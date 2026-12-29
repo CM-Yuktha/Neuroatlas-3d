@@ -1,227 +1,181 @@
-# NeuroAtlas 3D · EEG Tutor and Muse Lab
+<p align="center">
+  <img src="./assets/banner.svg" alt="NeuroAtlas 3D — Interactive 3D Brain Atlas, Adaptive EEG Tutor & Local Muse Lab" width="100%" />
+</p>
 
-Explore how a change at one scalp electrode affects several EEG traces.
-Practice interpretation with simulated cases, then review the effects of
-movement and technical interference in a four-channel Muse recording.
-The Anatomy workspace retains the original 52-structure explorer, inspired
-by [ashemag/human-atlas](https://github.com/ashemag/human-atlas).
+<p align="center">
+  <img src="https://img.shields.io/badge/React_19-0b1120?style=flat-square&logo=react&logoColor=38bdf8" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-0b1120?style=flat-square&logo=typescript&logoColor=38bdf8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Three.js_%2B_R3F-0b1120?style=flat-square&logo=threedotjs&logoColor=f8fafc" alt="Three.js + React Three Fiber" />
+  <img src="https://img.shields.io/badge/Vite-0b1120?style=flat-square&logo=vite&logoColor=a78bfa" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0b1120?style=flat-square&logo=tailwindcss&logoColor=2dd4bf" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Python_%2B_MNE-0b1120?style=flat-square&logo=python&logoColor=38bdf8" alt="Python + MNE-Python" />
+  <img src="https://img.shields.io/badge/scikit--learn-0b1120?style=flat-square&logo=scikitlearn&logoColor=fb923c" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT License" />
+</p>
 
-> **Education and research only.** The content and feedback policy have not
-> been clinically validated. Do not use them to diagnose epilepsy, assess
-> stress, locate brain activity, make treatment decisions or plan surgery.
-> The EEG tutor uses simulations. The Muse Lab replays recordings offline;
-> it has no live headset connection. Anatomical meshes combine average
-> template surfaces and procedural placeholders.
+---
 
-## Quick start
+**NeuroAtlas 3D** combines an interactive **52-structure 3D brain anatomy explorer** (upgraded with 26 real FreeSurfer `fsaverage` cortical & subcortical `.glb` meshes), an **adaptive EEG montage tutor**, and a **100% local, privacy-first Muse EEG Lab** powered by in-browser FFT analysis and offline `scikit-learn` / `MNE-Python` modeling.
 
-On the configured Windows computer, double-click **Start NeuroAtlas.cmd**.
-It starts the built app on loopback, preferring `http://127.0.0.1:53172/`,
-and opens the browser. Keep its window open. Close it with Ctrl+C.
-Use the same browser and port to resume saved practice.
+<p align="center">
+  <img src="./research/temporal-chain.png" alt="3D Cortical Brain Render with Temporal Chain Electrodes (P7, T7, F7)" width="68%" />
+  <br/>
+  <sub><i>Interactive 3D FreeSurfer cortical surface with temporal-chain scalp electrode overlay (P7 – T7 – F7)</i></sub>
+</p>
 
-For development, use Node.js 24 and npm. From the project directory:
+> [!IMPORTANT]
+> **Education and research only.** The content, signal-quality heuristics, and feedback policy have not been clinically validated. Do not use this app to diagnose epilepsy, assess stress, locate brain activity, make treatment decisions, or plan surgery. The EEG tutor uses synthetic simulations; Muse Lab replays recordings offline with no live headset connection.
+
+---
+
+## Three Integrated Workspaces
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <h3>1 · EEG Tutor (<code>#tutor</code>)</h3>
+      <p>Explore how a potential change at one scalp electrode propagates across <b>Bipolar</b> and <b>Referential</b> montages.</p>
+      <ul>
+        <li>Interactive cursor with <b>Show math</b> derivation</li>
+        <li>16-case synthetic curriculum (8 cases/round)</li>
+        <li>Confidence-calibrated adaptive recommendations</li>
+      </ul>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>2 · Muse Lab (<code>#lab</code>)</h3>
+      <p>Import consented, de-identified 4-channel Muse CSV recordings (<code>TP9, AF7, AF8, TP10</code>) completely offline.</p>
+      <ul>
+        <li>Web Worker <b>FFT.js</b> + <b>Papa Parse</b> pipeline</li>
+        <li>Fixed vs. Personalized artifact &amp; hold rules</li>
+        <li>Public task-comparison ML model details &amp; manual review export</li>
+      </ul>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>3 · 3D Anatomy (<code>#atlas</code>)</h3>
+      <p>Explore <b>52 neuroanatomical structures</b> across 9 layers with axial/coronal/sagittal clipping planes.</p>
+      <ul>
+        <li>26 real FreeSurfer <code>fsaverage</code> GLB meshes</li>
+        <li>White-matter tracts, Circle of Willis &amp; Cranial Nerves I–XII</li>
+        <li>Instant fuzzy search (<code>Fuse.js</code>) &amp; per-structure toggles</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend & 3D** | **React 19**, **TypeScript**, **Vite**, **Tailwind CSS**, **Three.js**, **React Three Fiber** (`@react-three/fiber` + `@react-three/drei`), **Zustand**, Fuse.js, Lucide Icons |
+| **AI/ML & EEG Processing** | **Python**, **NumPy**, **SciPy**, **scikit-learn** (`StandardScaler` + **Logistic Regression** with Leave-One-Group-Out CV), **MNE-Python**, **FFT.js**, **Papa Parse** |
+| **3D Neuroimaging Assets** | FreeSurfer `fsaverage` cortical/subcortical surfaces converted via `tools/build_meshes.py` & `tools/build_eeg_template.py` (inspired by [ashemag/human-atlas](https://github.com/ashemag/human-atlas)) |
+
+---
+
+## Quick Start
+
+### Development (Node.js 24 + npm)
 
 ```bash
 npm ci
-npm run dev
-npm test
-npm run build
+npm run dev        # Start Vite dev server
+npm test           # Run deterministic offline numerical & EEG tests
+npm run build      # Typecheck & production bundle into dist/
 npm run preview -- --host 127.0.0.1
 ```
 
-Rebuild after editing the source. Serve `dist/` over HTTP; opening the HTML
-directly from disk can block the analysis worker and mesh loading.
+> **Windows 1-click launch:** Double-click **`Start NeuroAtlas.cmd`** to serve the built app on loopback (`http://127.0.0.1:53172/`) and open it in your browser. Keep the terminal window open and press `Ctrl+C` to stop. Always serve `dist/` over HTTP so the Web Worker and `.glb` mesh loader work properly.
 
-## Try the combined workflow
+---
 
-1. **EEG Tutor** (`#tutor`): start with the temporal chain. Select T7,
-   switch between Bipolar and Referential, then move the cursor and use
-   **Show math**. Select an answer and your confidence. Check the explanation.
-   Each round presents eight cases from a library of 16. Wrong answers,
-   confidence and prior exposure change subsequent recommendations.
-2. **Explore a Muse simulation** opens a related point in the demo. At
-   8 seconds inspect the two frontal channels; at 16 seconds compare the
-   faster bursts behind the ears. **Next flag** and **Summary** navigate to
-   examples of interference, clipping and loss of signal. Playback continues
-   while a hold blanks the relative-alpha readout.
-3. **Muse Lab** (`#lab`): use **Open CSV** to import a consented, de-identified
-   recording. Check sensor mapping, reference and units before confirming.
-   Compare Fixed and Personalized rules. The information button explains
-   limits. On imported files **Model details** explains each public task
-   comparison. Select **Manual review** labels and export before reloading.
-4. Use **Practice a related synthetic case** to return to the tutor. The CSV
-   and marks remain in this tab. The contact information button opens a
-   related lobe in **Anatomy** (`#atlas`) for orientation. Scalp positions
-   do not imply a source underneath the electrode.
+## Try the Combined Workflow
 
-### Files and privacy
+1. **EEG Tutor (`#tutor`)**: Start with the temporal chain. Select `T7`, toggle between **Bipolar** and **Referential**, scrub the cursor, and click **Show math**. Answer with your confidence level to drive adaptive next-case recommendations.
+2. **Simulated Muse Replay**: Jump to **Explore a Muse simulation**—inspect the two frontal channels at `8s`, compare faster behind-the-ear bursts at `16s`, and step through interference, clipping, and signal-loss flags with **Next flag** and **Summary**.
+3. **Muse Lab (`#lab`)**: Click **Open CSV** to load a local 4-channel recording. Confirm sensor mapping, reference, and units (`µV`, `mV`, or `V`), compare **Fixed** vs. **Personalized** rules, inspect **Model details**, and export manual review labels.
+4. **3D Anatomy (`#atlas`)**: Jump straight from an electrode contact to its corresponding lobe for spatial orientation *(note: scalp positions do not imply a cortical source directly underneath the electrode)*.
 
-Accepted input: one continuous raw recording, 512–1,000,000 samples, up to
-48 MiB, 230–280 Hz, increasing timestamps (seconds, milliseconds or ISO
-dates), and four distinct voltage columns in µV, mV or V. Comma, semicolon
-and tab separators are supported. Example header:
+### Keyboard Shortcuts (`#atlas`)
+`R` Reset view · `Esc` Deselect · `B` Toggle sidebar · `I` Toggle info panel · `1`–`9` Toggle anatomy layers
 
-```text
-lsl_timestamp,0,1,2,3
-```
+---
 
-The suggested mapping for `0,1,2,3` is `TP9,AF7,AF8,TP10`. Confirm it against
-the actual recorder; the file does not specify units or reference. Names such
-as `RAW_AF7` also work. Band summaries and camera timestamps are unsuitable.
+## AI/ML, Signal Processing & Privacy
 
-CSV parsing, analysis and reviewer-model training run locally. A new upload,
-**Clear CSV**, closing the tab or reloading discards the imported recording
-and marks. The exported review contains relative times, features, labels,
-scores and hold decisions. It omits the filename, absolute timestamps and
-raw samples. Treat the export as potentially sensitive. Practice history
-(up to 500 responses) is stored in browser local storage and can be cleared
-from **Progress**. No service account or remote inference API is required.
+- **100% Local Processing**: CSV parsing (`Papa Parse`), spectral feature extraction (`FFT.js` in a dedicated Web Worker), and reviewer-model scoring run entirely in the browser—no cloud backend or API keys required.
+- **Offline ML Pipeline (`research/train_muse_tasks.py`)**: Uses **MNE-Python**, **NumPy**, **SciPy**, and **scikit-learn** (`StandardScaler` + balanced **Logistic Regression** with participant-independent `LeaveOneGroupOut` cross-validation) to benchmark 4-channel Muse 2 artifact/task classes (`Rest`, `Blink`, `Jaw clench`, `Head movement`).
+- **Supported CSV Format**: Continuous raw EEG recording (`512–1,000,000` samples, up to `48 MiB`, `230–280 Hz`), increasing timestamps (seconds, ms, or ISO), and four distinct voltage columns (comma, semicolon, or tab separated), e.g.:
+  ```text
+  lsl_timestamp,0,1,2,3
+  ```
+  Default mapping for `0,1,2,3` is `TP9,AF7,AF8,TP10` (`RAW_AF7`-style headers are also supported).
+- **Privacy by Default**: Closing/reloading the tab or clicking **Clear CSV** discards raw samples. Review exports omit filenames, absolute timestamps, and raw waveforms. Practice history (up to 500 responses) stays in browser `localStorage` and can be cleared anytime from **Progress**.
 
-### Experiments and tests
+### Research & Reproducibility
+- [Methods, validation results, limitations & reproduction](research/implementation.md)
+- [AI/ML & EEG Processing report (PDF)](research/NeuroAtlas-AIML-and-EEG-Processing.pdf)
+- [Research report (PDF)](research/NeuroAtlas-Research.pdf) & [editable research notes](research/medical-ai-ideas.md)
+- End-to-end smoke test: `python tests/browser_smoke.py http://127.0.0.1:53172` (Python Playwright + Chrome)
 
-- [Methods, validation results, limitations and reproduction](research/implementation.md)
-- [Earlier research report](research/NeuroAtlas-Research.pdf) and
-  [editable research notes](research/medical-ai-ideas.md)
-- `npm test`: deterministic offline tests with synthetic data.
-- `python tests/browser_smoke.py http://127.0.0.1:53172`: end-to-end test
-  against a running local server, with Python Playwright and installed Chrome.
-  Uses isolated browser storage and generated CSV content.
+---
 
-## Anatomy explorer
+## 52-Structure 3D Anatomy Index
 
-**52 structures** cover nine categories:
-
-- **White-matter tracts** (5): internal capsule, corticospinal tract
-  (rendered as a full descending path with decussation), arcuate fasciculus,
-  optic radiation (with Meyer's loop sweep), fornix.
-- **Blood supply** (6): circle of Willis (closed ring), ACA, MCA (with
-  perforator branch), PCA, basilar (+vertebrals), superior sagittal sinus.
-- **Cranial nerves I–XII** (12): each rendered as a fibre path from its
-  brainstem origin toward its target, with nuclei, course, lesion syndromes
-  and surgical notes (CN V includes its three divisions).
-- New **tube geometry** in the placeholder system: structures can define a
-  Catmull-Rom `path` of waypoints — used by every tract, vessel and nerve, and
-  available to any future entry in `structures.json`.
-
-Layer toggles (eye icons in the tree or keys `1`–`9`) show/hide each category;
-tracts, vessels and cranial-nerves layers start hidden and stay legible when
-sliced with the axial/coronal/sagittal plane. **Every individual structure also
-has its own eye toggle** (hover a row in the tree) — hidden parts are dimmed
-with a strikethrough, selecting one brings it back, and a "show all" button
-appears in the tree header whenever anything is hidden.
-
-Keyboard shortcuts: `R` reset view · `Esc` deselect · `B` toggle sidebar ·
-`I` toggle info panel · `1`–`9` toggle layers.
-
-### Structures included
+<details>
+<summary><strong>View all 52 structures across 9 layers (26 real FreeSurfer GLB meshes + procedural Catmull-Rom paths)</strong></summary>
 
 | Category | Structures |
-| --- | --- |
-| Lobes | frontal, parietal, temporal, occipital, insula |
-| Gyri & sulci | precentral, postcentral, superior temporal, Broca's area, Wernicke's area, angular |
-| Brodmann areas | BA4, BA3/1/2, BA17, BA44, BA22 |
-| Deep structures | thalamus, hypothalamus, hippocampus, amygdala, caudate, putamen, globus pallidus |
-| Brainstem & cerebellum | brainstem, cerebellum |
-| Ventricles | lateral, third, fourth |
-| White-matter tracts | internal capsule, corticospinal tract, arcuate fasciculus, optic radiation, fornix |
-| Blood supply | circle of Willis, ACA, MCA, PCA, basilar, superior sagittal sinus |
-| Cranial nerves | I olfactory · II optic · III oculomotor · IV trochlear · V trigeminal · VI abducens · VII facial · VIII vestibulocochlear · IX glossopharyngeal · X vagus · XI accessory · XII hypoglossal |
+| :--- | :--- |
+| **Lobes** | Frontal, parietal, temporal, occipital, insula |
+| **Gyri & Sulci** | Precentral, postcentral, superior temporal, Broca's area, Wernicke's area, angular |
+| **Brodmann Areas** | BA4, BA3/1/2, BA17, BA44, BA22 |
+| **Deep Structures** | Thalamus, hypothalamus, hippocampus, amygdala, caudate, putamen, globus pallidus |
+| **Brainstem & Cerebellum** | Brainstem, cerebellum |
+| **Ventricles** | Lateral, third, fourth |
+| **White-Matter Tracts** | Internal capsule, corticospinal tract, arcuate fasciculus, optic radiation (Meyer's loop), fornix |
+| **Blood Supply** | Circle of Willis, ACA, MCA, PCA, basilar (+ vertebrals), superior sagittal sinus |
+| **Cranial Nerves (I–XII)** | I Olfactory · II Optic · III Oculomotor · IV Trochlear · V Trigeminal (3 divisions) · VI Abducens · VII Facial · VIII Vestibulocochlear · IX Glossopharyngeal · X Vagus · XI Accessory · XII Hypoglossal |
 
-## Tech stack
+</details>
 
-TypeScript · React 19 · Vite 7 · Three.js (react-three-fiber + drei) · Zustand ·
-Tailwind CSS · Fuse.js · Papa Parse · fft.js · scikit-learn for offline model fitting.
+---
 
-## Project layout
+## Project Layout
 
-```
-├── index.html
+```text
+Neuroatlas-3d/
+├── assets/
+│   └── banner.svg             # Custom animated header banner
 ├── public/
-│   └── meshes/            # drop real <structure-id>.glb files here
-│       ├── README.md      # how to convert + orient real meshes
-│       └── manifest.json  # list of structure ids that have a real GLB
+│   └── meshes/                # 26 FreeSurfer fsaverage .glb meshes + manifest.json
 ├── src/
-│   ├── eeg/                  # tutor, Muse Lab, worker, signal analysis and model
-│   ├── data/
-│   │   ├── structures.json   # ALL anatomy/clinical content lives here
-│   │   └── TEMPLATE.md       # documented schema + writing guidelines
-│   ├── loaders/
-│   │   └── meshLoader.tsx    # GLB loading w/ placeholder fallback
-│   ├── components/           # Viewer, Sidebar, InfoPanel, TopBar, ViewControls, Disclaimer
-│   ├── store/useStore.ts     # Zustand state + category registry
-│   ├── types.ts              # shared TypeScript types
-│   └── App.tsx
-├── tests/                 # offline numerical checks and browser smoke test
-├── research/              # reports and reproducible analyses
-├── LICENSES.md            # sources & licenses for meshes/content
-└── README.md
+│   ├── eeg/                   # EEG Tutor, Muse Lab, Web Worker, FFT & signal features
+│   ├── components/            # 3D Viewer, Sidebar, InfoPanel, TopBar, ViewControls
+│   ├── data/                  # structures.json (52 entries) + schema TEMPLATE.md
+│   ├── loaders/               # GLB mesh loader with procedural placeholder fallback
+│   └── store/useStore.ts      # Zustand state & layer registry
+├── research/                  # Python MNE/scikit-learn scripts, PDFs & validation docs
+├── tools/                     # FreeSurfer mesh & EEG template builders (Python/Node)
+├── tests/                     # Offline numerical tests (eeg.test.mjs) & Playwright smoke test
+├── LICENSE                    # MIT license (code)
+└── LICENSES.md                # Per-source mesh & dataset attributions
 ```
 
-## Data schema
-
-One JSON entry per structure — full field-by-field documentation and a copy-paste
-template live in **`src/data/TEMPLATE.md`**. Quick reference:
-
-| Field | Purpose |
-| --- | --- |
-| `id` | kebab-case key; also the expected filename `<id>.glb` for real meshes |
-| `name` / `synonyms` / `latin` | naming, shown in tooltip + panel header |
-| `category` | `lobes`, `gyri`, `brodmann`, `deep`, `brainstem-cerebellum`, `ventricles`, `tracts`, `vessels`, `cranial-nerves` |
-| `function.summary` / `function.detailed` | plain-language first, detail second |
-| `location` | description + neighbour list |
-| `connections` | `inputs`, `outputs`, `pathways` |
-| `bloodSupply`, `innervation` | vascular/nervous supply |
-| `clinical[]` | lesion/stroke syndromes — `{ title, description }` |
-| `surgicalNotes` | landmarks & risks (education only) |
-| `related[]` | chips that jump to other structures |
-| `references[]` | textbooks cited (never quoted) |
-| `keywords[]` | feeds the Phase-3 symptom search |
-| `placeholder.parts[]` | procedural stand-in mesh: `sphere\|box\|capsule\|cylinder\|tube` with `position`, `size`, optional `rotation`, and `path` (waypoints) for tubes |
-
-Coordinate convention: **+X = anatomical right, +Y = superior, +Z = anterior**,
-units ≈ mm, brain centred near the origin.
-
-## Adding a new structure
-
-1. Add an entry to `src/data/structures.json` (copy the template from
-   `src/data/TEMPLATE.md`). Give it a distinct `color` and a plausible
-   `placeholder` position.
-2. It appears automatically in the tree, the 3D scene (placeholder), and the
-   info panel — no code changes needed.
-3. Later, drop a real mesh as `public/meshes/<id>.glb` and add the id to
-   `public/meshes/manifest.json`; the loader switches to your GLB and keeps the
-   placeholder as a fallback if the file is broken. Record the source in
-   `LICENSES.md`.
+---
 
 ## Roadmap
 
-- ✅ **Phase 1** — viewer + 10 structures, info panel, opacity/explode/reset
-- ✅ **Phase 2** — layer system with per-layer toggles (gyri, Brodmann areas,
-  deep structures, ventricles), slice/clipping plane (axial/coronal/sagittal)
-- ✅ **Search and EEG practice** — anatomy search, adaptive synthetic cases,
-  progress, sensor maps and local artifact-aware replay
-- ✅ **Phase 4** — white-matter tracts, Circle of Willis & vascular territories,
-  cranial nerves I–XII with nuclei — 52 structures total
-- ✅ **Real meshes** — 26 structures upgraded from the FreeSurfer fsaverage
-  atlas (cortical lobes, gyri, Brodmann areas, deep nuclei, brainstem,
-  cerebellum, ventricles) via `tools/build_meshes.py`; the rest keep
-  procedural placeholders (see `public/meshes/README.md`)
+- ✅ **3D Viewer & Layer System** — 52 structures across 9 toggleable layers + axial/coronal/sagittal clipping planes
+- ✅ **Real Neuroimaging Meshes** — 26 structures upgraded from FreeSurfer `fsaverage` via `tools/build_meshes.py`
+- ✅ **Adaptive EEG Tutor** — 16 synthetic cases, Bipolar/Referential math inspector, confidence-based adaptation
+- ✅ **Offline Muse Lab & ML Pipeline** — Local Web Worker FFT + Papa Parse CSV analysis, artifact/task logistic regression via `MNE-Python` + `scikit-learn`
 
-Note: tracts, vessels, cranial nerves, hypothalamus and corpus callosum still
-use procedural placeholder geometry — the GLB loader upgrades any structure
-individually as real data becomes available.
+---
 
-## Content policy
+## Content Policy & License
 
-All descriptive text is **original writing** created for this project. Standard
-textbooks (Kandel *Principles of Neural Science*, Snell *Clinical Neuroanatomy*,
-Duus *Topical Diagnosis in Neurology*, Rhoton *Cranial Anatomy and Surgical
-Approaches*, Purves *Neuroscience*) are cited as study references only — no
-passages are reproduced. Mesh sources and their licenses are tracked in
-[`LICENSES.md`](LICENSES.md).
-
-## License
-
-Code: MIT (see `LICENSE`). 3D assets: per-source licenses documented in
-`LICENSES.md`.
+All anatomical descriptions are original writing created for this project (standard neuroanatomy textbooks are cited as study references only; no passages are reproduced).
+- **Code:** MIT License ([`LICENSE`](LICENSE))
+- **3D Assets & Derived Model Weights:** Per-source licenses documented in [`LICENSES.md`](LICENSES.md)
