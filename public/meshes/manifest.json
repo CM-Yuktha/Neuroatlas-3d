@@ -1,0 +1,30 @@
+{
+  "structures": [
+    "amygdala",
+    "angular-gyrus",
+    "ba17",
+    "ba312",
+    "ba4",
+    "ba44",
+    "brainstem",
+    "broca-area",
+    "caudate",
+    "cerebellum",
+    "fourth-ventricle",
+    "frontal-lobe",
+    "globus-pallidus",
+    "hippocampus",
+    "insula",
+    "lateral-ventricle",
+    "occipital-lobe",
+    "parietal-lobe",
+    "postcentral-gyrus",
+    "precentral-gyrus",
+    "putamen",
+    "superior-temporal-gyrus",
+    "temporal-lobe",
+    "thalamus",
+    "third-ventricle",
+    "wernicke-area"
+  ]
+}

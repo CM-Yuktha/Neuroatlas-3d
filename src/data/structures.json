@@ -1,0 +1,2436 @@
+[
+  {
+    "id": "frontal-lobe",
+    "name": "Frontal lobe",
+    "synonyms": ["frontal cortex"],
+    "latin": "Lobus frontalis",
+    "category": "lobes",
+    "color": "#c96f4a",
+    "tagline": "Movement, planning, speech production, judgement and personality.",
+    "function": {
+      "summary": "The frontal lobe plans and initiates voluntary movement, produces spoken language, and carries the 'executive' machinery — working memory, judgement, impulse control and personality.",
+      "detailed": "The rearmost strip of the frontal lobe (precentral gyrus) contains the primary motor cortex, arranged as a distorted map of the body (the motor homunculus) that sends the final common command for voluntary movement down the corticospinal tract. Just in front of it, the premotor and supplementary motor areas prepare and sequence movements. The dominant-hemisphere inferior frontal gyrus (Broca's area) assembles the motor program for speech. The large prefrontal region in front of all this holds attention, working memory, planning, social judgement and inhibition of inappropriate behaviour — it is the slowest region to mature, reaching full wiring in the mid-twenties. The orbital (underside) surface connects with limbic structures and gauges the emotional value of choices."
+    },
+    "location": {
+      "description": "The largest lobe, occupying the entire front of each cerebral hemisphere, from the pole anteriorly back to the central sulcus, and from the convexity down to the orbital surface above the eye sockets.",
+      "neighbours": ["parietal-lobe", "temporal-lobe", "lateral ventricle (frontal horn)", "corpus callosum"]
+    },
+    "connections": {
+      "inputs": ["Sensory and association cortex (via superior longitudinal fasciculus)", "Thalamic mediodorsal and ventral lateral nuclei", "Basal ganglia loops", "Limbic system (amygdala, hippocampus)"],
+      "outputs": ["Corticospinal and corticobulbar tracts", "Basal ganglia and thalamus (re-entrant loops)", "Contralateral frontal lobe via corpus callosum", "Brainstem arousal systems"],
+      "pathways": ["Corticospinal tract", "Corticobulbar tract", "Frontopontine fibres", "Cingulum"]
+    },
+    "bloodSupply": "Anterior cerebral artery (medial surface and upper convexity), middle cerebral artery (lateral convexity, including Broca's area).",
+    "clinical": [
+      {
+        "title": "Broca's aphasia",
+        "description": "Damage to the inferior frontal gyrus of the dominant hemisphere leaves comprehension largely intact but speech effortful, slow and telegraphic, with frustrated awareness of the deficit."
+      },
+      {
+        "title": "Prefrontal (executive) syndromes",
+        "description": "Lesions of the prefrontal cortex produce personality change, poor planning, disinhibition or profound apathy/abulia depending on whether the orbital or frontal-pole region is involved. Classically illustrated by Phineas Gage's iron-rod injury."
+      },
+      {
+        "title": "Contralateral motor deficits",
+        "description": "Damage to the precentral gyrus weakens the opposite face and arm (MCA territory), while an anterior cerebral artery infarct preferentially affects the leg, because the leg homunculus lies on the medial surface that the ACA supplies."
+      },
+      {
+        "title": "Urinary incontinence and grasp reflex",
+        "description": "Medial frontal lesions near the supplementary motor and cingulate region can cause incontinence without awareness and primitive reflexes such as grasping."
+      }
+    ],
+    "surgicalNotes": "Frontal approaches (e.g. for tumour resection) must respect the precentral gyrus — 'do not operate behind the line of the precentral sulcus' — and dominant-hemisphere Broca's area. Awake mapping with direct electrical stimulation is used to identify eloquent motor and speech cortex. The frontal sinus may be traversed in anterior approaches and requires careful closure to prevent CSF leak and infection.",
+    "related": ["parietal-lobe", "temporal-lobe", "corpus-callosum", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (motor cortex and prefrontal chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed. (cerebral hemisphere chapter)",
+      "Purves et al., Neuroscience, 6th ed."
+    ],
+    "keywords": ["movement", "motor cortex", "broca", "aphasia", "planning", "personality", "prefrontal", "executive function", "homunculus"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 10, 44], "size": [46, 36, 36] }]
+    }
+  },
+  {
+    "id": "parietal-lobe",
+    "name": "Parietal lobe",
+    "synonyms": ["somatosensory cortex (region)"],
+    "latin": "Lobus parietalis",
+    "category": "lobes",
+    "color": "#d9a441",
+    "tagline": "Touch, body awareness, spatial attention and reading/writing.",
+    "function": {
+      "summary": "The parietal lobe interprets touch and body position, builds the brain's map of where the body and objects are in space, and hosts the dominant-hemisphere machinery for reading, writing and calculation.",
+      "detailed": "The postcentral gyrus holds the primary somatosensory cortex, a mirror image of the motor homunculus, receiving touch, pressure, joint position and pain information relayed through the thalamus. Behind it, association areas combine these signals with vision and hearing into a coherent sense of 'where things are', guiding reaching and eye movements. In the nondominant hemisphere this region underwrites spatial attention to the whole body and environment; in the dominant hemisphere the angular and supramarginal gyri link written and spoken language with meaning, supporting reading, writing and arithmetic."
+    },
+    "location": {
+      "description": "Upper back part of each hemisphere, bounded in front by the central sulcus, behind by the parieto-occipital sulcus, and below by the lateral (Sylvian) fissure.",
+      "neighbours": ["frontal-lobe", "occipital-lobe", "temporal-lobe", "lateral ventricle (body)"]
+    },
+    "connections": {
+      "inputs": ["Ventroposterior thalamic nuclei (somatosensory relay)", "Visual cortex (dorsal stream)", "Frontal eye fields"],
+      "outputs": ["Premotor and prefrontal cortex", "Corticospinal tract (modulation)", "Superior longitudinal (arcuate) fasciculus"],
+      "pathways": ["Dorsal somatosensory columns/medial lemniscus (cortical endpoint)", "Dorsal visual 'where/how' stream", "Superior longitudinal fasciculus"]
+    },
+    "bloodSupply": "Middle cerebral artery (lateral surface), anterior cerebral artery (medial surface, including the leg area of the sensory homunculus).",
+    "clinical": [
+      {
+        "title": "Hemispatial neglect",
+        "description": "Damage to the nondominant (usually right) inferior parietal region causes the patient to ignore the opposite half of space and their own body — eating from one side of the plate, dressing only one side — while primary sensation may be intact."
+      },
+      {
+        "title": "Gerstmann syndrome",
+        "description": "Dominant-hemisphere angular gyrus lesions produce the classic tetrad: agraphia, acalculia, finger agnosia and left–right disorientation."
+      },
+      {
+        "title": "Cortical sensory loss",
+        "description": "Postcentral gyrus lesions impair discriminative touch — astereognosis (cannot recognise objects by feel) and agraphesthesia (cannot 'read' numbers drawn on the skin) — while crude touch is preserved."
+      }
+    ],
+    "surgicalNotes": "Resections here risk permanent discriminative sensory loss; the postcentral gyrus is a hard limit for safe resection margins. Lesion mapping and somatosensory evoked potentials (SSEPs) are used to localise the hand and leg areas, especially along the interhemispheric fissure where the ACA branches supply the leg region.",
+    "related": ["frontal-lobe", "occipital-lobe", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (somatosensory system chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["touch", "sensory", "neglect", "attention", "gerstmann", "astereognosis", "spatial", "homunculus"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 26, -10], "size": [42, 28, 30] }]
+    }
+  },
+  {
+    "id": "temporal-lobe",
+    "name": "Temporal lobe",
+    "synonyms": ["temporal cortex"],
+    "latin": "Lobus temporalis",
+    "category": "lobes",
+    "color": "#7fb069",
+    "tagline": "Hearing, language comprehension, memory and emotion.",
+    "function": {
+      "summary": "The temporal lobe processes sound, understands spoken and written language (dominant side), forms new long-term memories with the hippocampus, and colours experience with emotion via the amygdala.",
+      "detailed": "Heschl's gyrus on the superior surface is the primary auditory cortex; the surrounding posterior superior temporal region of the dominant hemisphere (Wernicke's area) assigns meaning to speech. The inferior temporal and lateral surfaces recognise faces and objects (ventral visual 'what' stream). Medially, the hippocampus converts short-term experience into long-term memory, while the amygdala attaches emotional significance — especially fear — to events. The uncus forms the anterior-medial hook; it lies next to the third nerve and midbrain, which is why temporal lobe swelling is life-threatening."
+    },
+    "location": {
+      "description": "Lower lateral part of each hemisphere beneath the Sylvian fissure, extending from the temporal pole forward of the ear to the occipital boundary behind, with medial surfaces folding around the midbrain.",
+      "neighbours": ["frontal-lobe", "parietal-lobe", "occipital-lobe", "hippocampus", "lateral ventricle (inferior horn)", "brainstem"]
+    },
+    "connections": {
+      "inputs": ["Medial geniculate body (auditory relay)", "Optic radiation (inferior fibres, Meyer's loop)", "Olfactory bulb via piriform cortex"],
+      "outputs": ["Hippocampus → fornix → mammillary bodies", "Amygdala → hypothalamus and brainstem", "Arcuate fasciculus to frontal lobe", "Temporal thalamic radiations"],
+      "pathways": ["Auditory radiation", "Optic radiation (Meyer's loop)", "Fornix/Papez circuit", "Arcuate fasciculus"]
+    },
+    "bloodSupply": "Middle cerebral artery (lateral surface), posterior cerebral artery (medial/inferior surface, including hippocampus and uncus).",
+    "clinical": [
+      {
+        "title": "Wernicke's (receptive) aphasia",
+        "description": "Dominant posterior superior temporal damage produces fluent but nonsensical speech with poor comprehension; the patient is often unaware of the jargon output."
+      },
+      {
+        "title": "Temporal lobe epilepsy",
+        "description": "Seizures arising from mesial temporal structures cause a preceding aura (rising epigastric sensation, déjà vu, fear), unresponsiveness with automatisms such as lip-smacking, and a postictal amnestic fog. Hippocampal sclerosis is the commonest pathology."
+      },
+      {
+        "title": "Memory impairment",
+        "description": "Bilateral medial temporal damage (e.g. herpes simplex encephalitis, surgical bilateral resection) prevents formation of new declarative memories, as famously demonstrated by patient H.M."
+      },
+      {
+        "title": "Upper quadrantanopia and uncal herniation",
+        "description": "Meyer's loop injury causes a 'pie in the sky' contralateral superior quadrantanopia. Expanding temporal lobe mass pushes the uncus over the tentorial edge, compressing the third nerve and midbrain — a neurosurgical emergency."
+      }
+    ],
+    "surgicalNotes": "Anterior temporal lobectomy for epilepsy must preserve dominant-hemisphere language (mapped with Wada/awake testing and cortical stimulation) and avoid damaging Meyer's loop, the posterior uncinate fibres and the anterior choroidal supply to the internal capsule. Mesial structures (amygdala, uncus, hippocampus) are approached through the superior temporal or transsylvian corridors; the trochlear nerve and basal vein run under the tentorial edge nearby.",
+    "related": ["hippocampus", "frontal-lobe", "occipital-lobe", "brainstem"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (audition, memory, temporal lobe chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (temporal approaches)"
+    ],
+    "keywords": ["hearing", "auditory", "wernicke", "aphasia", "memory", "amnesia", "epilepsy", "seizure", "amygdala", "fear", "déjà vu", "quadrantanopia"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [34, -18, 14], "size": [16, 20, 32] },
+        { "shape": "sphere", "position": [-34, -18, 14], "size": [16, 20, 32] }
+      ]
+    }
+  },
+  {
+    "id": "occipital-lobe",
+    "name": "Occipital lobe",
+    "synonyms": ["visual cortex", "striate cortex (region)"],
+    "latin": "Lobus occipitalis",
+    "category": "lobes",
+    "color": "#5b8fd9",
+    "tagline": "The brain's visual processing plant.",
+    "function": {
+      "summary": "The occipital lobe receives and begins to interpret vision: the calcarine cortex maps the visual world point-for-point, and surrounding areas analyse motion, form and colour.",
+      "detailed": "The primary visual cortex (V1, Brodmann 17) lines the calcarine sulcus on the medial surface. Retinal fibres arrive via the optic radiation in a strict retinotopic map — the macula occupies a disproportionately large posterior part (cortical magnification), and the upper visual field maps below the calcarine sulcus. From V1, information splits into a dorsal stream toward the parietal lobe (where and how to act on objects) and a ventral stream toward the temporal lobe (what objects are). Higher visual areas handle motion (V5/MT), depth and colour; damage to these can selectively erase one aspect of sight while leaving the rest intact."
+    },
+    "location": {
+      "description": "The rearmost part of each hemisphere, in front of the occipital bone, between the parieto-occipital sulcus above and the preoccipital notch below; its medial surface is split by the horizontal calcarine sulcus.",
+      "neighbours": ["parietal-lobe", "temporal-lobe", "lateral ventricle (occipital horn)", "cerebellum (across the tentorium)"]
+    },
+    "connections": {
+      "inputs": ["Lateral geniculate nucleus via optic radiation", "Pulvinar (visual attention)", "Superior colliculus (extrageniculate)"],
+      "outputs": ["Parietal association cortex (dorsal stream)", "Temporal association cortex (ventral stream)", "Frontal eye fields (via parietal relay)"],
+      "pathways": ["Optic radiation (geniculocalcarine tract)", "Dorsal and ventral visual streams"]
+    },
+    "bloodSupply": "Posterior cerebral artery — calcarine branch for the primary visual cortex, parieto-occipital and temporal branches for association areas. The occipital pole tip may also receive a wedge of middle cerebral supply (macular sparing territory).",
+    "clinical": [
+      {
+        "title": "Contralateral homonymous hemianopia",
+        "description": "Unilateral occipital infarction (classically PCA territory) blinds the opposite half of the visual field in both eyes, with matching half-field defects because each cortex represents the contralateral visual world."
+      },
+      {
+        "title": "Macular sparing",
+        "description": "PCA occlusion often spares central vision because the occipital pole tip has dual supply (PCA + distal MCA) and the macula has huge cortical representation."
+      },
+      {
+        "title": "Cortical blindness and Anton syndrome",
+        "description": "Bilateral occipital damage causes blindness with normal pupils and intact eye movements; patients may deny blindness (Anton syndrome) when association areas are also affected."
+      },
+      {
+        "title": "Visual agnosia",
+        "description": "Association-area damage lets the eyes see but the mind not recognise — objects or faces (prosopagnosia) cannot be identified despite intact primary vision."
+      }
+    ],
+    "surgicalNotes": "Occipital approaches are used for occipital horn lesions, PCA aneurysms and falcotentiral tumours; the calcarine cortex and optic radiation limit resection laterally. The tentorium and transverse sinus bound the inferior approach, and bridging veins to the superior sagittal and transverse sinuses constrain medial dissection.",
+    "related": ["parietal-lobe", "temporal-lobe", "thalamus", "cerebellum"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (vision chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed. (visual pathway)",
+      "Purves et al., Neuroscience, 6th ed."
+    ],
+    "keywords": ["vision", "visual cortex", "hemianopia", "blindness", "agnosia", "prosopagnosia", "calcarine", "visual field"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 2, -58], "size": [30, 26, 26] }]
+    }
+  },
+  {
+    "id": "insula",
+    "name": "Insula",
+    "synonyms": ["island of Reil", "insular cortex"],
+    "latin": "Insula",
+    "category": "lobes",
+    "color": "#b07fd9",
+    "tagline": "Hidden fifth lobe: taste, interoception, pain and gut feelings.",
+    "function": {
+      "summary": "The insula is the cortex folded inside the Sylvian fissure; it senses the body's interior state (heartbeat, gut, breath), processes taste and vestibular signals, and integrates them into subjective feeling — including pain, nausea, craving and emotion.",
+      "detailed": "The insular cortex sits buried beneath the opercula (the 'lids' of frontal, parietal and temporal cortex that cover it). Its anterior granular/dysgranular part receives viscerosensory input — taste from the thalamic ventral posteromedial nucleus, general visceral sensation from the nucleus of the solitary tract relayed via the thalamus — and represents internal body state on a somatotopic map. Posterior insula is linked with secondary somatosensory cortex in localising pain intensity and location. Because the insula merges bodily signals with limbic valuation, it is considered a hub for conscious interoceptive feeling: 'gut feelings', disgust, empathy for pain and addiction craving all engage it heavily."
+    },
+    "location": {
+      "description": "Deep within each Sylvian fissure, covered by frontal, parietal and temporal opercula; revealed only when the fissure lips are pulled apart. Triangular, ringed by the circular sulcus, with short gyri in front and one long gyrus behind.",
+      "neighbours": ["frontal-lobe", "temporal-lobe", "parietal-lobe", "claustrum", "middle cerebral artery (M1/M2 branches overlie it)"]
+    },
+    "connections": {
+      "inputs": ["Ventromedial thalamic nuclei (taste, visceral)", "Nucleus tractus solitarius relay", "Somatosensory cortex SII", "Amygdala and orbitofrontal cortex"],
+      "outputs": ["Orbitofrontal and anterior cingulate cortex", "Amygdala and hypothalamus (visceral motor influence)", "Prefrontal cortex"],
+      "pathways": ["Central sulcus of insula demarcates gustatory/visceral front from somatosensory back; no single named tract — connectivity is via opercular white matter and limbic pathways"]
+    },
+    "bloodSupply": "Middle cerebral artery — insular (cortical) branches of the M2 segment fan over its surface.",
+    "clinical": [
+      {
+        "title": "Insular epilepsy",
+        "description": "Seizures from the insula produce peculiar auras: throat choking/laryngeal tightness, nausea, abdominal warmth, salivation and fear — often misdiagnosed as temporal lobe epilepsy; insular electrodes are needed to tell them apart."
+      },
+      {
+        "title": "Stroke presentation mimicking other disease",
+        "description": "Insular infarcts cause vertigo, imbalance and limb ataxia (vestibular connections) — a well-known stroke-mimic syndrome that can be mistaken for peripheral vestibular disease."
+      },
+      {
+        "title": "Craving and addiction",
+        "description": "Insular damage has been reported to abruptly abolish cigarette smoking craving, implicating it in conscious drug urge."
+      }
+    ],
+    "surgicalNotes": "Insular surgery (tumour or epilepsy) is high-risk: M2 branches cross the surface and must be dissected free, the uncinate and inferior fronto-occipital fasciculi lie deep and damage causes speech/motor deficits, and the lateral lenticulostriate arteries supplying the internal capsule arise from the M1 just medial to the insular plane. Short- and long-insular gyri are identified through the transsylvian or transopercular routes.",
+    "related": ["temporal-lobe", "frontal-lobe", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (taste and visceral sensation)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (insular and sylvian anatomy)"
+    ],
+    "keywords": ["taste", "gustation", "interoception", "pain", "nausea", "craving", "addiction", "vestibular", "epilepsy", "operculum"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [42, -2, 6], "size": [7, 13, 18] },
+        { "shape": "sphere", "position": [-42, -2, 6], "size": [7, 13, 18] }
+      ]
+    }
+  },
+  {
+    "id": "thalamus",
+    "name": "Thalamus",
+    "synonyms": ["dorsal thalamus"],
+    "latin": "Thalamus dorsalis",
+    "category": "deep",
+    "color": "#d94f6e",
+    "tagline": "The great relay and gatekeeper between body/world and cortex.",
+    "function": {
+      "summary": "The thalamus is a pair of egg-shaped nuclear masses in the centre of the brain that relays nearly all sensory and motor traffic to the cortex, filters what reaches awareness, and sets cortical arousal states.",
+      "detailed": "Each thalamus consists of dozens of nuclei grouped by the Y-shaped internal medullary lamina: the ventral tier relays somatosensory (VPL/VPM) and cerebellar/basal-ganglia motor information (VL), the medial geniculate relays hearing and the lateral geniculate vision, while the pulvinar and mediodorsal nuclei engage in attention, language and executive loops with association cortex. Except for olfaction, every sensory modality synapses here before reaching cortex. Thalamic neurons are also gated by the surrounding reticular nucleus and by arousal systems — during sleep they switch into burst mode, cutting off the outside world. Intralaminar nuclei participate in diffuse cortical activation and pain perception."
+    },
+    "location": {
+      "description": "Paired ovoid masses flanking the third ventricle, forming most of the lateral walls of that ventricle and lying under the lateral ventricles, above the midbrain; each is about 3 cm long.",
+      "neighbours": ["internal capsule", "third ventricle", "lateral ventricle", "caudate nucleus", "hypothalamus (below, separated by hypothalamic sulcus)", "midbrain"]
+    },
+    "connections": {
+      "inputs": ["Spinothalamic and medial lemniscus systems", "Optic tract and auditory radiation", "Cerebellar dentate nucleus", "Basal ganglia (globus pallidus, substantia nigra)", "Reticular formation and cortex itself (reciprocal)"],
+      "outputs": ["Reciprocal, point-to-point projections to virtually all cortical areas", "Striatum", "Brainstem arousal systems"],
+      "pathways": ["Sensory radiations through internal capsule (thalamic radiations)", "Geniculocalcarine and auditory radiations", "Ansa lenticularis / lenticular fasciculus loops"]
+    },
+    "bloodSupply": "Perforating branches of the posterior cerebral artery (paramedian thalamoperforators), posterior communicating and anterior choroidal arteries; a 'thalamic paramedian artery' variant may supply both sides from one side.",
+    "clinical": [
+      {
+        "title": "Dejerine–Roussy (thalamic) syndrome",
+        "description": "After partial lateral thalamic infarction, initial numbness of the opposite body gives way weeks later to severe burning, weather-sensitive pain out of proportion to stimuli (allodynia) — the prototype of central post-stroke pain."
+      },
+      {
+        "title": "Paramedian thalamic infarction",
+        "description": "Bilateral paramedian supply from one artery means a single embolus causes sudden coma or hypersomnia with vertical gaze palsy and severe amnesia — a classic localising combination."
+      },
+      {
+        "title": "Surgical target",
+        "description": "The ventral intermediate (Vim) nucleus is a standard deep-brain-stimulation target for essential tremor and Parkinsonian tremor; lesions here abolish tremor at the cost of possible sensory side-effects."
+      }
+    ],
+    "surgicalNotes": "Approaching the thalamus (colloid cysts, tumours, DBS lead placement) demands precise avoidance of the internal capsule laterally, the vein of Galen and internal cerebral veins above, and the hypothalamus below. Stereotactic atlases and intraoperative physiology (microelectrode recording of thalamic cells with tremor-frequency firing) are used to localise Vim and other targets within a few millimetres.",
+    "related": ["internal-capsule", "hypothalamus", "brainstem", "frontal-lobe"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (thalamus and sensory relay chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed. (diencephalon)",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["relay", "sensation", "sensory", "pain syndrome", "dejerine", "arousal", "sleep", "db", "tremor", "vigilance"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [11, 4, -6], "size": [9, 11, 14] },
+        { "shape": "sphere", "position": [-11, 4, -6], "size": [9, 11, 14] }
+      ]
+    }
+  },
+  {
+    "id": "hippocampus",
+    "name": "Hippocampus",
+    "synonyms": ["hippocampus proper", "Ammon's horn"],
+    "latin": "Hippocampus (cornu Ammonis)",
+    "category": "deep",
+    "color": "#4fb8a8",
+    "tagline": "The brain's memory encoder and spatial navigator.",
+    "function": {
+      "summary": "The hippocampus converts short-term experience into lasting declarative memory (facts and events) and builds cognitive maps of place, encoding where you are and where you have been.",
+      "detailed": "Curled within the medial temporal lobe, the hippocampus is structured as a folded sheet: the entorhinal cortex feeds new information through the dentate gyrus and the CA3→CA1→subiculum trisynaptic circuit, then back out to cortex for long-term storage. Because output storage is cortical, the hippocampus is needed to lay memories down, not to keep them — bilateral damage produces devastating anterograde amnesia (patient H.M.) while old memories survive. 'Place cells' in CA1 and 'grid cells' in entorhinal cortex fire at specific locations, constructing an internal GPS. It is also among the most seizure-prone and plastic structures in the brain: it shrinks with chronic epilepsy (mesial temporal sclerosis) and grows with intensive spatial training (London taxi drivers)."
+    },
+    "location": {
+      "description": "Paired, curled grey structures on the floor of the inferior (temporal) horn of each lateral ventricle, running anteroposteriorly along the medial temporal lobe from the uncus back beneath the splenium region.",
+      "neighbours": ["temporal-lobe", "amygdala (anterior to head)", "lateral ventricle (inferior horn)", "parahippocampal gyrus", "posterior cerebral artery branches", "fornix (output)"]
+    },
+    "connections": {
+      "inputs": ["Entorhinal cortex (perforant and alvear paths)", "Medial septal nucleus (cholinergic, via fornix)", "Amygdala (emotional tagging)", "Contralateral hippocampus via hippocampal commissure"],
+      "outputs": ["Fornix → mammillary bodies → anterior thalamus (Papez circuit)", "Entorhinal cortex (back to association cortex)", "Mammillary body and cingulate loops"],
+      "pathways": ["Perforant path", "Papez circuit (hippocampus → fornix → mammillary body → anterior thalamic nucleus → cingulate → cingulum → entorhinal cortex)"]
+    },
+    "bloodSupply": "Posterior cerebral artery branches — anterior hippocampal artery (often from the anterior choroidal), and middle/posterior hippocampal arteries from the PCA (P2/P3 segments).",
+    "clinical": [
+      {
+        "title": "Anterograde amnesia",
+        "description": "Bilateral mesial temporal damage (surgical resection, herpes simplex encephalitis, hypoxia) prevents forming new conscious memories while intelligence and procedural learning remain intact."
+      },
+      {
+        "title": "Mesial temporal sclerosis / temporal lobe epilepsy",
+        "description": "The commonest cause of drug-resistant temporal lobe epilepsy: hippocampal neuronal loss and gliosis produce MRI shrinkage and T2 signal change; anterior hippocampectomy cures seizures in the majority of such patients."
+      },
+      {
+        "title": "Transient global amnesia and Alzheimer changes",
+        "description": "Transient global amnesia is thought to involve temporary hippocampal dysfunction; the entorhinal–hippocampal circuit is also the earliest site of Alzheimer pathology, which is why memory complaint precedes other deficits."
+      }
+    ],
+    "surgicalNotes": "Selective amygdalohippocampectomy (transsylvian, transsulcal or middle-temporal routes) removes the amygdala and parahippocampal/hippocampal structures for epilepsy while sparing lateral temporal cortex and language. Key hazards: the anterior choroidal artery, the optic radiation running in the temporal stem (Meyer's loop), the trochlear nerve and PCA branches in the ambient cistern medially, and the vein of Labbé laterally.",
+    "related": ["temporal-lobe", "thalamus", "fornix", "amygdala"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (memory and hippocampal chapters)",
+      "Purves et al., Neuroscience, 6th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (mesial temporal anatomy)"
+    ],
+    "keywords": ["memory", "amnesia", "hm", "place cells", "navigation", "spatial", "epilepsy", "sclerosis", "papez", "learning"],
+    "placeholder": {
+      "parts": [
+        { "shape": "capsule", "position": [27, -14, 4], "size": [4.5, 34, 0], "rotation": [90, 0, 0] },
+        { "shape": "capsule", "position": [-27, -14, 4], "size": [4.5, 34, 0], "rotation": [90, 0, 0] }
+      ]
+    }
+  },
+  {
+    "id": "corpus-callosum",
+    "name": "Corpus callosum",
+    "synonyms": ["callosal commissure"],
+    "latin": "Corpus callosum",
+    "category": "tracts",
+    "color": "#e8e2d0",
+    "tagline": "The great bridge of fibres joining the two hemispheres.",
+    "function": {
+      "summary": "The corpus callosum is the largest white-matter commissure: roughly 200 million axons that let the two hemispheres share information so the brain acts as one integrated mind.",
+      "detailed": "Arching over the ventricles from front to back, the callosum is described in parts: rostrum and genu anteriorly, body in the middle, isthmus and bulbous splenium behind. Fibres are topographically organised — frontal fibres through the genu and anterior body, motor and sensory cortex links in the mid-body, and visual/association fibres through the isthmus and splenium (which also carries the forceps major connecting occipital lobes). Interhemispheric transfer lets a stimulus seen or felt on one side be named or matched using the other hemisphere; when it is cut, the two halves can act semi-independently — the famous split-brain experiments of Sperry and Gazzaniga."
+    },
+    "location": {
+      "description": "Thick midline fibre sheet forming the roof of the lateral ventricles and the floor of the interhemispheric fissure, spanning from the frontal region to the occipital region above the thalami.",
+      "neighbours": ["lateral ventricle (immediately below)", "cingulate gyrus (above)", "anterior cerebral arteries (pericallosal, running on its surface)", "thalamus (below body/isthmus)"]
+    },
+    "connections": {
+      "inputs": ["Cortical pyramidal neurons of layers II/III from broad cortical areas"],
+      "outputs": ["Mirror-area cortex of the opposite hemisphere (homotopic and heterotopic connections)"],
+      "pathways": ["Forceps minor (genu, frontal lobes)", "Forceps major (splenium, occipital lobes)", "Tapetum (lateral spread to temporal lobes)"]
+    },
+    "bloodSupply": "Pericallosal branch of the anterior cerebral artery along its length; splenium additionally supplied by posterior pericallosal branches of the posterior cerebral artery.",
+    "clinical": [
+      {
+        "title": "Split-brain (disconnection) syndrome",
+        "description": "After callosal section (rarely done now for epilepsy), the left hand cannot name objects placed in it, each hemisphere may give conflicting answers, and patients describe an 'alien hand' acting on its own."
+      },
+      {
+        "title": "Alexia without agraphia",
+        "description": "A splenial/PCA lesion disconnects visual input from the left language area: the patient can write but cannot read what they have just written."
+      },
+      {
+        "title": "Marchiafava–Bignami disease",
+        "description": "Demyelination and necrosis of the callosal body (classically in severe alcoholism) causing gait disorder, dementia and coma."
+      }
+    ],
+    "surgicalNotes": "Callosotomy for refractory epilepsy is staged (anterior then posterior) to limit disconnection morbidity. Interhemispheric approaches to intraventricular and pericallosal lesions (e.g. via the anterior callosal section for colloid cysts) must watch for bridging veins to the superior sagittal sinus, the pericallosal arteries on the callosal surface, and the exact extent of section (usually 2 cm behind the genu for access).",
+    "related": ["frontal-lobe", "occipital-lobe", "lateral-ventricle"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (hemispheric specialisation)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (interhemispheric approaches)"
+    ],
+    "keywords": ["commissure", "split brain", "alexia", "alien hand", "hemispheres", "white matter", "callosotomy", "disconnection"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [0, 14, -2], "size": [4, 4.5, 50] },
+        { "shape": "sphere", "position": [0, 20, -22], "size": [4, 5, 14], "rotation": [0, 0, 0] }
+      ]
+    }
+  },
+  {
+    "id": "cerebellum",
+    "name": "Cerebellum",
+    "synonyms": ["little brain"],
+    "latin": "Cerebellum",
+    "category": "brainstem-cerebellum",
+    "color": "#8a9b5c",
+    "tagline": "Coordination, balance and error-correction for movement.",
+    "function": {
+      "summary": "The cerebellum compares intended movement with actual performance and corrects the difference in real time — producing smooth, accurate, well-timed motion — and also contributes to balance, eye movement control and even some cognitive timing functions.",
+      "detailed": "Sitting behind the brainstem under the occipital lobes, the cerebellum has a massively folded cortex (folia) with three functional zones: the vestibulocerebellum (flocculonodular lobe) manages balance and eye stabilisation; the spinocerebellum (vermis and paravermal zones) tunes posture and limb movement using error feedback from the spinal cord; and the cerebrocerebellum (lateral hemispheres) plans and times voluntary movements in loops with the cerebral cortex through the dentate nucleus and thalamus. Its sole output is from the deep nuclei (dentate, emboliform, globose, fastigial) via the superior cerebellar peduncle; damage never causes weakness or paralysis, only ataxia, tremor with action, dysdiadochokinesia, nystagmus and dysarthria."
+    },
+    "location": {
+      "description": "In the posterior cranial fossa, below the tentorium cerebelli and behind the pons/medulla; connected to the brainstem by the three cerebellar peduncles. Midline vermis plus two large hemispheres with tonsils projecting down toward the foramen magnum.",
+      "neighbours": ["brainstem", "occipital-lobe (across tentorium)", "fourth ventricle (anterior to vermis)", "foramen magnum (tonsils above it)"]
+    },
+    "connections": {
+      "inputs": ["Vestibular nerve and nuclei (inferior peduncle)", "Spinocerebellar tracts (inferior peduncle)", "Cortico-ponto-cerebellar fibres (middle peduncle — the largest afferent pathway in the CNS)", "Inferior olive (climbing fibres)"],
+      "outputs": ["Superior cerebellar peduncle → contralateral red nucleus and ventral lateral thalamus → motor cortex", "Fastigial nucleus → vestibular and reticular nuclei"],
+      "pathways": ["Cortico-ponto-cerebellar loop", "Spinocerebellar (dorsal and cuneocerebellar) pathways", "Vestibulocerebellar pathway"]
+    },
+    "bloodSupply": "Three paired cerebellar arteries: superior cerebellar (SCA, superior surface), anterior inferior cerebellar (AICA, anterior inferior surface and flocculus, travels with CN VII/VIII), posterior inferior cerebellar (PICA, inferior surface and tonsils, from vertebral artery).",
+    "clinical": [
+      {
+        "title": "Cerebellar ataxia",
+        "description": "Midline (vermal) lesions cause truncal ataxia — drunken, staggering gait with preserved limb coordination; hemisphere lesions cause ipsilateral limb ataxia, intention tremor, dysmetria and dysdiadochokinesia."
+      },
+      {
+        "title": "PICA infarction / lateral medullary involvement",
+        "description": "PICA territory strokes produce vertigo, ipsilateral limb ataxia and dysarthria; when the vertebral/PICA supply to the lateral medulla is lost, Wallenberg syndrome results."
+      },
+      {
+        "title": "Cerebellar tonsillar herniation",
+        "description": "A posterior fossa mass pushes the tonsils down through the foramen magnum, compressing the medulla and vital centres — sudden respiratory arrest can follow; this is the feared complication of cerebellar haemorrhage."
+      }
+    ],
+    "surgicalNotes": "Suboccipital (retrosigmoid, midline or far-lateral) approaches reach the cerebellum; the transverse and sigmoid sinuses and the venous confluence bound the field. The tonsil–foramen magnum relationship guides decompression (as in Chiari malformation). Retrosigmoid work shares the corridor with CN V, VII and VIII in the cerebellopontine angle; particular care is taken with bridging veins to the tentorium and the flocculus marking the VII/VIII complex.",
+    "related": ["brainstem", "occipital-lobe", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (cerebellum chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (posterior fossa)"
+    ],
+    "keywords": ["coordination", "ataxia", "balance", "tremor", "intention tremor", "nystagmus", "dysarthria", "posterior fossa", "tonsils", "chiari"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [19, -30, -48], "size": [23, 14, 19] },
+        { "shape": "sphere", "position": [-19, -30, -48], "size": [23, 14, 19] }
+      ]
+    }
+  },
+  {
+    "id": "brainstem",
+    "name": "Brainstem",
+    "synonyms": ["midbrain–pons–medulla complex"],
+    "latin": "Truncus encephali",
+    "category": "brainstem-cerebellum",
+    "color": "#c9a227",
+    "tagline": "Life-support traffic hub: consciousness, breathing, and all cables between brain and body.",
+    "function": {
+      "summary": "The brainstem carries every motor and sensory pathway between cortex and spinal cord, houses the nuclei of cranial nerves III–XII, runs the vital automatic systems (breathing, heart rate, blood pressure, swallowing), and maintains consciousness through the reticular activating system.",
+      "detailed": "From top to bottom: the midbrain contains visual/auditory reflex centres (superior and inferior colliculi), the substantia nigra and the red nucleus, plus third and fourth nerve nuclei. The pons holds the middle cerebellar peduncle, pontine nuclei relaying cortex to cerebellum, and vestibular, facial, abducens and trigeminal nuclei. The medulla manages breathing rhythm and reflexes (swallowing, coughing, vomiting), contains the gracile/cuneate nuclei relaying fine touch and position, and gives rise to the hypoglossal, vagal, glossopharyngeal and spinal accessory functions. Woven through all three is the reticular formation — its rostral part sustains wakefulness; its caudal medullary centres are the so-called vital centres. Because pathways and nuclei are packed millimetres apart, tiny brainstem lesions cause dramatic crossed (alternating) syndromes."
+    },
+    "location": {
+      "description": "Centrally in the posterior cranial fossa, continuous above with the diencephalon and below with the spinal cord at the foramen magnum; anterior to the cerebellum and fourth ventricle.",
+      "neighbours": ["cerebellum", "basilar artery (on its front surface)", "fourth ventricle (behind pons/upper medulla)", "third ventricle/hypothalamus (above)", "clivus and foramen magnum"]
+    },
+    "connections": {
+      "inputs": ["Corticospinal and corticobulbar tracts", "Medial lemniscus, spinothalamic tract", "Cerebellar peduncles", "Hypothalamospinal (autonomic) fibres"],
+      "outputs": ["Cranial nerves III–XII to head, neck and viscera", "Reticulospinal and vestibulospinal tracts to spinal cord", "Ascending sensory systems to thalamus", "Raphe nuclei and locus coeruleus projections throughout the neuraxis"],
+      "pathways": ["Corticospinal tract (decussating in medullary pyramids)", "Medial lemniscus", "Spinothalamic tract", "Central tegmental tract", "Medial longitudinal fasciculus"]
+    },
+    "bloodSupply": "Vertebrobasilar system: posterior cerebral and superior cerebellar arteries for the midbrain, paramedian and short circumferential basilar branches for the pons, vertebral artery and anterior/posterior spinal + PICA branches for the medulla.",
+    "clinical": [
+      {
+        "title": "Locked-in syndrome",
+        "description": "Basilar artery occlusion damaging the ventral pons spares consciousness and vertical eye movement but abolishes all other movement — patients are fully awake yet can only communicate with their eyes."
+      },
+      {
+        "title": "Alternating (crossed) brainstem syndromes",
+        "description": "Because the CN nucleus and the crossing motor fibres are injured together, lesions produce ipsilateral cranial nerve palsy with contralateral limb weakness — e.g. Weber (third nerve palsy + opposite hemiplegia, midbrain) or Wallenberg (lateral medulla: vertigo, hoarseness, crossed facial/body pain loss)."
+      },
+      {
+        "title": "Reticular formation damage",
+        "description": "Tegmental lesions of the upper pons/midbrain cause coma; medullary respiratory-centre injury causes irregular breathing and apnea — the mechanism of sudden death in high cervical cord and brainstem injuries."
+      }
+    ],
+    "surgicalNotes": "The brainstem tolerates no margin: safe-entry zones (e.g. the peri-facial colliculus, supratrigeminal zone) and millimetre planning define any intrinsic lesion surgery. Vascular approaches along the clivus must respect the basilar artery and its perforators — the perforator-rich zones (midbrain and lower pons) have essentially no collateral supply. Awake physiology mapping is not feasible here; stereotaxy, tractography and neuromonitoring (BAEP, MEP) carry the margin decisions.",
+    "related": ["cerebellum", "thalamus", "cn5-trigeminal", "cn10-vagus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (brainstem and cranial nerve chapters)",
+      "Duus, Topical Diagnosis in Neurology (brainstem syndromes)",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (brainstem surgery)"
+    ],
+    "keywords": ["consciousness", "breathing", "coma", "locked in", "cranial nerves", "reticular", "vital centres", "swallowing", "crossed syndrome", "wallenberg", "weber"],
+    "placeholder": {
+      "parts": [
+        { "shape": "capsule", "position": [0, -14, -32], "size": [9, 42, 0] },
+        { "shape": "sphere", "position": [0, 3, -34], "size": [10, 10, 12] }
+      ]
+    }
+  },
+  {
+    "id": "precentral-gyrus",
+    "name": "Precentral gyrus",
+    "synonyms": ["primary motor cortex", "M1", "motor strip"],
+    "latin": "Gyrus precentralis",
+    "category": "gyri",
+    "color": "#e06a3f",
+    "tagline": "Final command centre for voluntary movement — the motor homunculus.",
+    "function": {
+      "summary": "The precentral gyrus is the primary motor cortex: the strip where voluntary movement commands are generated and dispatched down the corticospinal tract to the opposite half of the body.",
+      "detailed": "Running parallel to and immediately in front of the central sulcus, it holds a point-to-point map of the contralateral body — the motor homunculus: leg and foot on the medial surface (paracentral lobule), hand and face disproportionately large on the convexity, reflecting the fine control they demand. Its giant pyramidal (Betz) cells in layer V form the corticospinal tract, while other outputs reach the motor nuclei of cranial nerves. M1 mainly sets force, direction and rhythm of movement; the plan itself is built upstream in premotor and supplementary motor areas and continuously tuned by cerebellar and basal ganglia loops that feed back into M1 through the ventral lateral thalamus."
+    },
+    "location": {
+      "description": "Anterior to the central sulcus in both hemispheres, from the inferior frontal region up over the convexity onto the medial surface (paracentral lobule).",
+      "neighbours": ["postcentral-gyrus", "frontal-lobe", "ba4", "lateral ventricle (frontal horn)"]
+    },
+    "connections": {
+      "inputs": ["Premotor and supplementary motor cortex", "Cerebellum via ventral lateral thalamus", "Basal ganglia loops via thalamus", "Primary somatosensory cortex"],
+      "outputs": ["Corticospinal tract", "Corticobulbar (corticonuclear) fibres", "Contralateral M1 via corpus callosum"],
+      "pathways": ["Corticospinal tract", "Corticobulbar tract"]
+    },
+    "bloodSupply": "Middle cerebral artery (lateral surface, including hand and face areas), anterior cerebral artery (medial surface — the leg area).",
+    "clinical": [
+      {
+        "title": "Artery-specific weakness",
+        "description": "MCA infarcts weaken the opposite face and arm; ACA infarcts preferentially weaken the leg, because each part of the body maps to a different vascular territory across the gyrus."
+      },
+      {
+        "title": "Jacksonian (focal motor) seizures",
+        "description": "Irritative lesions produce clonic jerking that marches across the homunculus — for example from hand up the arm — sometimes followed by transient postictal (Todd's) paralysis."
+      },
+      {
+        "title": "Circumscribed monoparesis",
+        "description": "Small cortical infarcts can weaken a single limb segment (classically the hand) with hyperreflexia and a positive Babinski — upper motor neuron signs that distinguish it from peripheral lesions."
+      }
+    ],
+    "surgicalNotes": "The central sulcus is located intraoperatively by median nerve SSEP phase reversal and direct stimulation. Resections stop at the precentral sulcus; even subcortical work deep to the gyrus risks permanent hand deficit because corticospinal fibres fan out just beneath it.",
+    "related": ["postcentral-gyrus", "ba4", "frontal-lobe", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (motor cortex chapters)",
+      "Duus, Topical Diagnosis in Neurology",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["m1", "motor", "homunculus", "hemiparesis", "jacksonian", "seizure", "betz cells", "weakness", "babinski"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 22, 11], "size": [36, 18, 5] }]
+    }
+  },
+  {
+    "id": "postcentral-gyrus",
+    "name": "Postcentral gyrus",
+    "synonyms": ["primary somatosensory cortex", "S1"],
+    "latin": "Gyrus postcentralis",
+    "category": "gyri",
+    "color": "#e0a13f",
+    "tagline": "First cortical stop for touch and body position — the sensory homunculus.",
+    "function": {
+      "summary": "The postcentral gyrus is the primary somatosensory cortex: it receives touch, pressure, joint position, pain and temperature from the opposite half of the body, relayed through the ventroposterior thalamus.",
+      "detailed": "It mirrors the precentral layout with its own sensory homunculus — hand, lips and tongue large laterally, leg medial. Cytoarchitectonically it comprises areas 3a/3b/1/2 in sequence: 3a handles muscle-spindle input, 3b is the core skin map, 1 refines texture, 2 builds object shape and size — which is why damage here destroys discriminative touch while leaving crude sensation and the raw afferents intact. Outputs feed parietal association cortex (spatial integration), motor cortex (sensorimotor calibration) and insular pathways (pain affect)."
+    },
+    "location": {
+      "description": "Posterior bank of the central sulcus and the posterior wall of the paracentral lobule, in both hemispheres.",
+      "neighbours": ["precentral-gyrus", "parietal-lobe", "ba312", "thalamus (ventroposterior nuclei)"]
+    },
+    "connections": {
+      "inputs": ["Ventral posterolateral (VPL) and posteromedial (VPM) thalamic nuclei", "Medial lemniscus and spinothalamic relays", "Contralateral S1 via corpus callosum"],
+      "outputs": ["Parietal association cortex", "Premotor and motor cortex", "Insular and cingulate pain pathways"],
+      "pathways": ["Dorsal column–medial lemniscus system (cortical endpoint)", "Spinothalamic system (cortical endpoint)"]
+    },
+    "bloodSupply": "Middle cerebral artery (lateral surface), anterior cerebral artery (medial surface, leg region).",
+    "clinical": [
+      {
+        "title": "Cortical sensory loss",
+        "description": "Astereognosis (cannot identify a coin by feel), agraphesthesia (cannot read numbers traced on the skin) and loss of two-point discrimination, while crude touch and pinprick remain — the signature of S1 or its thalamic relay damage."
+      },
+      {
+        "title": "Focal sensory seizures",
+        "description": "Irritative S1 lesions cause tingling or numbness that marches through the opposite limb, mimicking a Jacksonian motor march."
+      },
+      {
+        "title": "Sensory component of neglect",
+        "description": "Right parietal damage extending into postcentral association cortex adds tactile inattention on the left to visual neglect."
+      }
+    ],
+    "surgicalNotes": "SSEP phase reversal across the central sulcus and stimulation mapping (patients report tingling in a defined body part) protect hand and lip areas; parietal resections stay anterior to the postcentral bank to avoid permanent discriminative loss.",
+    "related": ["precentral-gyrus", "ba312", "parietal-lobe", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (somatosensory chapters)",
+      "Duus, Topical Diagnosis in Neurology",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["s1", "touch", "sensation", "astereognosis", "agraphesthesia", "two point discrimination", "tingling", "numbness"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 21, 1], "size": [34, 16, 5] }]
+    }
+  },
+  {
+    "id": "superior-temporal-gyrus",
+    "name": "Superior temporal gyrus",
+    "synonyms": ["STG", "auditory association cortex (region)"],
+    "latin": "Gyrus temporalis superior",
+    "category": "gyri",
+    "color": "#82b054",
+    "tagline": "Hearing's cortical home — and, on the dominant side, where sound becomes language.",
+    "function": {
+      "summary": "The superior temporal gyrus processes all complex sound: its anterior–upper surface holds the primary auditory cortex (Heschl's gyri), and on the dominant side its posterior part is the core of Wernicke's language comprehension region.",
+      "detailed": "Heschl's gyri, on the superior bank inside the Sylvian fissure, are the tonotopic primary auditory cortex; surrounding belt and parabelt areas analyse pitch, melody and sound location. The posterior superior temporal gyrus and sulcus decode speech sounds and voices; on the dominant side this merges into Wernicke's region that attaches word meanings, while the nondominant side specialises in prosody — the emotional music of speech. The superior temporal sulcus alongside is also central to biological-motion and face-voice integration."
+    },
+    "location": {
+      "description": "First temporal convolution below the Sylvian fissure on each lateral surface; its upper surface forms the planum temporale, famously larger on the language-dominant side.",
+      "neighbours": ["temporal-lobe", "wernicke-area", "insula", "lateral ventricle (inferior horn)"]
+    },
+    "connections": {
+      "inputs": ["Medial geniculate body via auditory radiation", "Contralateral auditory cortex (callosal)", "Thalamic pulvinar"],
+      "outputs": ["Arcuate fasciculus to frontal language and motor areas", "Temporal association and limbic cortex", "Wernicke's region projections"],
+      "pathways": ["Auditory radiation", "Arcuate fasciculus", "Superior longitudinal fasciculus"]
+    },
+    "bloodSupply": "Middle cerebral artery — inferior and superior temporal branches (the region lies in the MCA territory's inferior division).",
+    "clinical": [
+      {
+        "title": "Receptive language loss",
+        "description": "Infarction of the dominant posterior STG (MCA inferior division) produces Wernicke-type fluent jargon aphasia with poor comprehension."
+      },
+      {
+        "title": "Auditory agnosia and pure word deafness",
+        "description": "Bilateral superior temporal damage allows hearing of non-speech sounds but not the recognition of spoken words or melodies."
+      },
+      {
+        "title": "Psychosis link",
+        "description": "Reduced STG volume and aberrant activity here correlate with auditory verbal hallucinations in schizophrenia."
+      }
+    ],
+    "surgicalNotes": "Dominant-side temporal surgery demands awake language mapping (naming, speech perception tasks) because the posterior STG is eloquent; the vein of Labbé and the internal capsule's sublenticular limb bound safe resection corridors.",
+    "related": ["temporal-lobe", "wernicke-area", "broca-area", "insula"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (audition and language)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["hearing", "auditory", "heschl", "wernicke", "language", "prosody", "hallucination", "pure word deafness", "planum temporale"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [33, -5, 16], "size": [10, 9, 30] },
+        { "shape": "sphere", "position": [-33, -5, 16], "size": [10, 9, 30] }
+      ]
+    }
+  },
+  {
+    "id": "broca-area",
+    "name": "Broca's area",
+    "synonyms": ["speech production area", "inferior frontal language area"],
+    "latin": "Area Brocae (gyri frontales inferiores, pars opercularis et triangularis)",
+    "category": "gyri",
+    "color": "#e05c6e",
+    "tagline": "Speech production — turning thought into ordered words out loud.",
+    "function": {
+      "summary": "Broca's area, in the dominant inferior frontal gyrus, assembles the motor program of speech — word order, articulation sequencing — and contributes heavily to grammar and sentence construction.",
+      "detailed": "It spans pars opercularis (BA44) and pars triangularis (BA45), sitting just in front of the mouth and face region of the motor homunculus, with which it collaborates to drive articulators. It receives meaning-in-context from Wernicke's region via the arcuate fasciculus and superior longitudinal fasciculus, then packages language into fluently ordered output. It is not purely for speech: it is engaged in syntactic comprehension, action sequencing and even observational understanding of tool use — a general 'assembly' role for ordered behaviour."
+    },
+    "location": {
+      "description": "Dominant (almost always left) inferior frontal gyrus, directly anterior to the precentral gyrus' face area and above the orbital surface.",
+      "neighbours": ["precentral-gyrus", "frontal-lobe", "wernicke-area (across the Sylvian fissure)", "insula"]
+    },
+    "connections": {
+      "inputs": ["Wernicke's region via arcuate fasciculus", "Premotor and supplementary motor cortex", "Thalamic mediodorsal nucleus"],
+      "outputs": ["Primary motor cortex (mouth/larynx area)", "Back to temporal language cortex", "Prefrontal executive regions"],
+      "pathways": ["Arcuate fasciculus", "Superior longitudinal fasciculus", "Fronto-temporal language network"]
+    },
+    "bloodSupply": "Middle cerebral artery — superior division (anterior and prefrontal branches, ascending frontal/opercular branches).",
+    "clinical": [
+      {
+        "title": "Broca (expressive) aphasia",
+        "description": "Speech becomes effortful, slow and telegraphic ('walk… dog… yesterday') while comprehension stays largely intact; patients are painfully aware of errors and often have right-sided weakness because the nearby motor strip is involved."
+      },
+      {
+        "title": "Apraxia of speech",
+        "description": "Pure articulation-planning disorder — distorted, groping production without the grammatical collapse — seen with lesions between Broca's region and the motor strip."
+      },
+      {
+        "title": "Recovery patterns",
+        "description": "Young patients often regain fluency through right-hemisphere homologue recruitment; late recovery tends to rely on perilesional left cortex — relevant to prognosis counselling after stroke."
+      }
+    ],
+    "surgicalNotes": "Awake craniotomy with object-naming and speech tasks is the standard: resections within about 1 cm of mapped speech sites carry high risk of lasting aphasia. The fronto-orbital veins and the superior limiting sulcus of the insula bound the deep dissection.",
+    "related": ["wernicke-area", "ba44", "precentral-gyrus", "frontal-lobe"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (language chapters)",
+      "Duus, Topical Diagnosis in Neurology",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["speech", "aphasia", "expressive", "broca", "naming", "syntax", "telegraphic", "articulation"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [-38, 2, 33], "size": [10, 11, 11] }]
+    }
+  },
+  {
+    "id": "wernicke-area",
+    "name": "Wernicke's area",
+    "synonyms": ["language comprehension area", "posterior superior temporal language region"],
+    "latin": "Area Wernicke (gyrus temporalis superior, pars posterior)",
+    "category": "gyri",
+    "color": "#5cb8e0",
+    "tagline": "Language comprehension — turning heard and read words into meaning.",
+    "function": {
+      "summary": "Wernicke's region, in the dominant posterior superior temporal lobe, assigns meaning to spoken and written language — the comprehension end of the language circuit.",
+      "detailed": "Centred on posterior BA22 but extending into the superior temporal sulcus, angular and supramarginal gyri, it maps auditory word forms onto distributed semantic stores. It connects forward to Broca's area through the arcuate fasciculus, enabling repetition and fluent production. Note that pure meaning storage is wider than this region — semantic memory involves temporal, frontal and parietal networks — but Wernicke's region is where word recognition and comprehension converge first."
+    },
+    "location": {
+      "description": "Dominant hemisphere, posterior superior temporal gyrus and sulcus, just behind Heschl's gyri, extending back toward the angular gyrus.",
+      "neighbours": ["superior-temporal-gyrus", "angular-gyrus", "broca-area (via arcuate fasciculus)", "temporal-lobe"]
+    },
+    "connections": {
+      "inputs": ["Primary auditory cortex (Heschl's gyri)", "Visual word-form area via ventral stream", "Semantic association cortex"],
+      "outputs": ["Broca's area via arcuate fasciculus", "Angular/supramarginal gyri", "Prefrontal executive areas"],
+      "pathways": ["Arcuate fasciculus", "Superior longitudinal fasciculus", "Ventral semantic stream"]
+    },
+    "bloodSupply": "Middle cerebral artery — inferior division (posterior temporal branches).",
+    "clinical": [
+      {
+        "title": "Wernicke (receptive) aphasia",
+        "description": "Fluent, well-articulated but meaningless jargon with neologisms and impaired comprehension; unlike Broca patients, these patients often lack insight into their own output."
+      },
+      {
+        "title": "Transcortical sensory aphasia",
+        "description": "Watershed damage isolating the region from association cortex spares repetition — patients can repeat fluently but cannot comprehend or generate meaningful speech."
+      },
+      {
+        "title": "Word deafness",
+        "description": "Selective bilateral temporal damage can leave patients able to speak, read and hear non-speech sounds yet unable to understand spoken words."
+      }
+    ],
+    "surgicalNotes": "Awake mapping uses comprehension tasks (auditory naming, sentence verification); posterior dominant temporal resections are tailored to mapped comprehension sites to balance seizure freedom against language loss.",
+    "related": ["broca-area", "superior-temporal-gyrus", "angular-gyrus", "temporal-lobe"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (language chapters)",
+      "Duus, Topical Diagnosis in Neurology",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["comprehension", "receptive aphasia", "wernicke", "jargon", "word deafness", "meaning", "fluent aphasia"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [-33, -5, -14], "size": [11, 10, 13] }]
+    }
+  },
+  {
+    "id": "angular-gyrus",
+    "name": "Angular gyrus",
+    "synonyms": ["parieto-temporo-occipital association cortex (BA39)"],
+    "latin": "Gyrus angularis",
+    "category": "gyri",
+    "color": "#b88f3f",
+    "tagline": "Crossroads of vision, touch and language — reading, writing and arithmetic live here.",
+    "function": {
+      "summary": "The angular gyrus binds information across modalities: it converts written words into meaning, supports calculation and finger knowledge, and is central to language, number and semantic integration on the dominant side.",
+      "detailed": "Wrapped around the posterior end of the superior temporal sulcus (Brodmann 39), it receives converging input from visual (ventral stream), auditory (Wernicke region) and somatosensory association areas, making it a multimodal 'association of associations'. Dominant-side functions include reading comprehension, writing, calculation and metaphor/semantic retrieval; bilateral involvement appears in self-referential thought and memory retrieval (default-mode network). The right angular region contributes to spatial and body-schema processing together with the inferior parietal lobule."
+    },
+    "location": {
+      "description": "Posterior inferior parietal lobule, just behind the supramarginal gyrus, arching over the posterior end of the superior temporal sulcus.",
+      "neighbours": ["wernicke-area", "parietal-lobe", "occipital-lobe", "supramarginal gyrus"]
+    },
+    "connections": {
+      "inputs": ["Visual association cortex (ventral stream)", "Wernicke's region", "Somatosensory association cortex"],
+      "outputs": ["Prefrontal cortex", "Temporal semantic system", "Wernicke's region and frontal language areas"],
+      "pathways": ["Superior longitudinal fasciculus II/III", "Arcuate fasciculus (posterior end)", "Inferior longitudinal and fronto-occipital fasciculi"]
+    },
+    "bloodSupply": "Middle cerebral artery — angular branch (terminal MCA); a classic watershed zone with the posterior cerebral territory.",
+    "clinical": [
+      {
+        "title": "Gerstmann syndrome",
+        "description": "Dominant angular lesions produce the tetrad of agraphia, acalculia, finger agnosia and left–right disorientation."
+      },
+      {
+        "title": "Alexia with agraphia",
+        "description": "Damage here disconnects visual word recognition from language meaning — the patient can neither read nor write, though speech is preserved."
+      },
+      {
+        "title": "Transcortical sensory features",
+        "description": "Watershed infarction around the angular gyrus yields fluent aphasia with preserved repetition and impaired comprehension."
+      }
+    ],
+    "surgicalNotes": "Awake mapping with reading and calculation tasks is used for dominant-side parietal lesions; its watershed position makes it vulnerable during prolonged hypoperfusion (e.g. carotid occlusion), and MCA terminal-branch emboli commonly lodge here.",
+    "related": ["wernicke-area", "parietal-lobe", "occipital-lobe", "broca-area"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (language and attention)",
+      "Duus, Topical Diagnosis in Neurology",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["gerstmann", "agraphia", "acalculia", "alexia", "reading", "arithmetic", "finger agnosia", "semantics", "watershed"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [-35, 13, -30], "size": [11, 11, 11] }]
+    }
+  },
+  {
+    "id": "ba4",
+    "name": "Brodmann area 4",
+    "synonyms": ["primary motor cortex", "agranular frontal area", "motor strip"],
+    "latin": "Area Brodmann 4",
+    "category": "brodmann",
+    "color": "#ff6b4a",
+    "tagline": "BA4 — the cytoarchitectonic motor strip with giant Betz cells.",
+    "function": {
+      "summary": "Brodmann area 4 is the cytological definition of primary motor cortex: an agranular strip of precentral cortex containing giant Betz cells that issue the final cortical command for voluntary movement.",
+      "detailed": "It is agranular — lacking the granular layer IV of sensory cortex — with a hypertrophic layer V holding the largest neurons in the CNS (Betz cells, up to ~100 µm). Area 4 coincides almost exactly with the precentral gyrus and its somatotopic map; it drives force and direction of contralateral movement through the corticospinal tract, with reciprocal loops from cerebellum and basal ganglia via the ventral lateral thalamus."
+    },
+    "location": {
+      "description": "Precentral gyrus, posterior frontal lobe, anterior bank of the central sulcus extending onto the medial surface.",
+      "neighbours": ["precentral-gyrus", "ba312", "frontal-lobe"]
+    },
+    "connections": {
+      "inputs": ["Premotor/SMA", "Cerebellum and basal ganglia via VL thalamus", "S1"],
+      "outputs": ["Corticospinal and corticobulbar tracts", "Premotor networks"],
+      "pathways": ["Corticospinal tract"]
+    },
+    "bloodSupply": "MCA (lateral, prerolandic/central branches) and ACA (medial, leg region).",
+    "clinical": [
+      {
+        "title": "Focal motor deficits",
+        "description": "Lesions produce contralateral weakness distributed by the homunculus — face/arm (MCA) or leg (ACA) — with upper motor neuron signs."
+      },
+      {
+        "title": "Focal motor seizures",
+        "description": "Irritative BA4 lesions cause marching clonic jerks; a classic localising sign in tumour workups."
+      }
+    ],
+    "surgicalNotes": "Intraoperative stimulation mapping identifies 'motor-positive' sites; planned resections stop at BA4 boundaries to avoid permanent paresis, using SSEP phase reversal and subcortical MEP monitoring.",
+    "related": ["precentral-gyrus", "ba312", "frontal-lobe"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["ba4", "betz", "agranular", "motor strip", "corticospinal"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 22, 10.5], "size": [35, 17, 4] }]
+    }
+  },
+  {
+    "id": "ba312",
+    "name": "Brodmann areas 3, 1, 2",
+    "synonyms": ["primary somatosensory cortex", "S1", "postcentral sensory strip"],
+    "latin": "Areae Brodmann 3, 1 et 2",
+    "category": "brodmann",
+    "color": "#ffd24a",
+    "tagline": "BA3/1/2 — the four-subdivision sensory strip of the postcentral gyrus.",
+    "function": {
+      "summary": "The primary somatosensory cortex is really four interleaved maps: 3a (muscle spindle input), 3b (core skin map), 1 (texture) and 2 (object size and shape), each with its own homunculus.",
+      "detailed": "Area 3b is the fundamental thalamic recipient for cutaneous receptors; 3a covers proprioception from spindles; 1 processes texture differences; 2 integrates inputs into shape and size — allowing stereognosis. The four maps sit in sequence from the central sulcus bank (3a/3b) onto the crown (1) and posterior face (2), with rapid cross-map communication enabling object recognition by touch."
+    },
+    "location": {
+      "description": "Postcentral gyrus: posterior bank of the central sulcus and its surface, extending onto the medial surface for the leg.",
+      "neighbours": ["postcentral-gyrus", "ba4", "parietal-lobe"]
+    },
+    "connections": {
+      "inputs": ["VPL/VPM thalamic nuclei", "Contralateral S1"],
+      "outputs": ["Parietal association cortex (areas 5/7)", "Motor cortex", "Insular pain network"],
+      "pathways": ["Dorsal column–medial lemniscus", "Spinothalamic systems (cortical endpoints)"]
+    },
+    "bloodSupply": "MCA lateral branches and ACA medial branches (leg area).",
+    "clinical": [
+      {
+        "title": "Discriminative sensory loss",
+        "description": "Selective 3b/1/2 damage preserves crude touch but destroys texture, shape and position discrimination — astereognosis in the affected hand."
+      },
+      {
+        "title": "Sensory-level differentiation",
+        "description": "Cortical S1 loss (here) spares crude touch, unlike cord-level spinothalamic lesions — a key bedside differentiator."
+      }
+    ],
+    "surgicalNotes": "Stimulation mapping in awake cases elicits paraesthesias in defined body parts, allowing safe margins around hand and lip representations; the central sulcus SSEP phase reversal anchors the map intraoperatively.",
+    "related": ["postcentral-gyrus", "ba4", "thalamus"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed.", "Purves et al., Neuroscience, 6th ed."],
+    "keywords": ["ba3", "ba1", "ba2", "s1", "touch", "stereognosis", "proprioception"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 21, 1], "size": [33, 15, 4] }]
+    }
+  },
+  {
+    "id": "ba17",
+    "name": "Brodmann area 17",
+    "synonyms": ["primary visual cortex", "V1", "striate cortex"],
+    "latin": "Area Brodmann 17 (area striata)",
+    "category": "brodmann",
+    "color": "#4a9fff",
+    "tagline": "BA17 — V1, the striped cortex where conscious vision begins.",
+    "function": {
+      "summary": "Brodmann area 17 is the primary visual cortex lining the calcarine sulcus: a strict retinotopic map of the opposite visual field, and the first cortical stage of seeing.",
+      "detailed": "Named 'striate' for the visible line of Gennari (a thickened layer IV). The macula occupies a greatly enlarged posterior pole (cortical magnification), the upper visual field maps below the calcarine sulcus, and the far periphery reaches deep onto the medial surface. It feeds two streams — dorsal (to parietal: where/how) and ventral (to temporal: what) — and receives a point-to-point projection from the lateral geniculate body via the optic radiation."
+    },
+    "location": {
+      "description": "Walls of the calcarine sulcus on the medial occipital surface, extending slightly onto the occipital pole.",
+      "neighbours": ["occipital-lobe", "ba18 (association area)", "thalamus (LGN)"]
+    },
+    "connections": {
+      "inputs": ["Lateral geniculate nucleus via optic radiation", "Pulvinar (modulatory)"],
+      "outputs": ["Areas 18/19 (visual association)", "Dorsal and ventral streams", "Superior colliculus loops"],
+      "pathways": ["Optic radiation (geniculocalcarine tract)"]
+    },
+    "bloodSupply": "Posterior cerebral artery — calcarine branch; pole tip also fed by distal MCA (basis of macular sparing).",
+    "clinical": [
+      {
+        "title": "Homonymous hemianopia",
+        "description": "Unilateral BA17 loss blinds the opposite half-field in both eyes with matching defects; PCA occlusion is the classic cause."
+      },
+      {
+        "title": "Cortical blindness / Anton syndrome",
+        "description": "Bilateral striate damage blinds with normal pupils; patients may deny blindness when association cortex is also damaged."
+      }
+    ],
+    "surgicalNotes": "Occipital approaches map the calcarine surface; the optic radiation sweeps lateral to V1 in the sagittal stratum — lateral resections risk quadrantanopia even with intact striate cortex.",
+    "related": ["occipital-lobe", "thalamus", "parietal-lobe"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed. (vision)", "Snell, Clinical Neuroanatomy, 8th ed."],
+    "keywords": ["ba17", "v1", "striate", "gennari", "hemianopia", "cortical blindness", "vision"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 2, -62], "size": [22, 18, 5] }]
+    }
+  },
+  {
+    "id": "ba44",
+    "name": "Brodmann area 44",
+    "synonyms": ["pars opercularis", "(core of Broca's area)"],
+    "latin": "Area Brodmann 44",
+    "category": "brodmann",
+    "color": "#ff4a7a",
+    "tagline": "BA44 — the opercular core of Broca's speech-planning region.",
+    "function": {
+      "summary": "Brodmann area 44, the pars opercularis of the dominant inferior frontal gyrus, is the cytoarchitectonic core of Broca's area for articulation sequencing and syntax.",
+      "detailed": "Dysgranular cortex with strong connections to the orofacial motor strip and the premotor system; on the dominant side it computes hierarchical word order (syntax) and articulatory programs; on both sides it participates in action sequencing and tool-use observation. Its homologue on the right governs prosodic structure — the melody of speech."
+    },
+    "location": {
+      "description": "Inferior frontal gyrus, pars opercularis — wedged between the precentral gyrus and pars triangularis, covered by the frontal operculum.",
+      "neighbours": ["broca-area", "precentral-gyrus", "ba45 (pars triangularis)", "insula"]
+    },
+    "connections": {
+      "inputs": ["Arcuate fasciculus from temporal language cortex", "Premotor cortex"],
+      "outputs": ["Motor cortex (articulators)", "Frontal opercular networks"],
+      "pathways": ["Arcuate fasciculus", "Superior longitudinal fasciculus"]
+    },
+    "bloodSupply": "MCA superior division (opercular branches).",
+    "clinical": [
+      {
+        "title": "Non-fluent aphasia",
+        "description": "Dominant BA44 involvement is the classic substrate of Broca-type effortful speech with preserved comprehension."
+      },
+      {
+        "title": "Apraxia of speech",
+        "description": "Smaller BA44/subcortical lesions isolate articulation planning errors from grammatical breakdown."
+      }
+    ],
+    "surgicalNotes": "Awake stimulation mapping treats speech arrests and paraphasias as hard boundaries; BA44–BA45 coverage varies between individuals, so mapping (not anatomy alone) defines resection margins.",
+    "related": ["broca-area", "precentral-gyrus", "insula"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["ba44", "opercularis", "broca", "syntax", "speech planning"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [-38, 2, 33.5], "size": [9, 10, 9] }]
+    }
+  },
+  {
+    "id": "ba22",
+    "name": "Brodmann area 22",
+    "synonyms": ["(core of Wernicke's area)", "posterior superior temporal area"],
+    "latin": "Area Brodmann 22",
+    "category": "brodmann",
+    "color": "#4ad2ff",
+    "tagline": "BA22 — the temporal association core of language comprehension.",
+    "function": {
+      "summary": "Brodmann area 22 is broad auditory association cortex; on the dominant side its posterior part forms the core of Wernicke's region for understanding speech.",
+      "detailed": "Anterior BA22 processes complex sounds (melody, timbre, voice identity); posterior dominant BA22 maps heard word forms onto meanings and feeds them via the arcuate fasciculus to frontal production areas. The right-hemisphere posterior BA22 handles prosody and contextual inference — why right-sided damage flattens emotional tone in speech."
+    },
+    "location": {
+      "description": "Superior temporal gyrus and sulcus, from behind Heschl's gyri toward the parieto-temporal junction.",
+      "neighbours": ["wernicke-area", "superior-temporal-gyrus", "angular-gyrus"]
+    },
+    "connections": {
+      "inputs": ["Primary auditory cortex", "Ventral visual stream (written words)"],
+      "outputs": ["Broca's area via arcuate fasciculus", "Semantic temporal networks", "Angular gyrus"],
+      "pathways": ["Arcuate fasciculus", "Ventral semantic stream"]
+    },
+    "bloodSupply": "MCA inferior division (posterior temporal branches).",
+    "clinical": [
+      {
+        "title": "Receptive (fluent) aphasia",
+        "description": "Dominant posterior BA22 lesions produce fluent jargon with impaired comprehension — Wernicke-type aphasia."
+      },
+      {
+        "title": "Prosodic flattening",
+        "description": "Right posterior BA22 damage produces flat, robot-like speech melody despite intact words."
+      }
+    ],
+    "surgicalNotes": "Language-positive sites are mapped with auditory comprehension tasks in awake surgery; posterior temporal veins (Labbé territory) and the optic radiation below constrain approaches.",
+    "related": ["wernicke-area", "superior-temporal-gyrus", "broca-area"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed.", "Purves et al., Neuroscience, 6th ed."],
+    "keywords": ["ba22", "wernicke", "comprehension", "prosody", "auditory association"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [-33, -5, -14.5], "size": [10, 9, 12] }]
+    }
+  },
+  {
+    "id": "amygdala",
+    "name": "Amygdala",
+    "synonyms": ["amygdaloid body", "amygdaloid nucleus"],
+    "latin": "Corpus amygdaloideum",
+    "category": "deep",
+    "color": "#d96c9f",
+    "tagline": "Almond-shaped alarm centre — attaches fear and emotional weight to experience.",
+    "function": {
+      "summary": "The amygdala evaluates the emotional significance of events — especially threat — and triggers the body's fear response while helping the hippocampus store emotionally charged memories.",
+      "detailed": "A cluster of nuclei in the medial temporal lobe: basolateral nuclei receive highly processed sensory input from cortex and thalamus; the central nucleus outputs to hypothalamic and brainstem autonomic centres, producing the fight-or-flight cascade (pounding heart, sweating, freezing). The lateral nucleus is the site of fear conditioning — a tone paired with shock becomes a lasting threat signal. The amygdala also modulates memory consolidation (via stress hormones on the hippocampus), drives attention to faces and fearful expressions, and contributes to aggression and mating behaviours in animal studies."
+    },
+    "location": {
+      "description": "In the anterior medial temporal lobe, immediately in front of and above the hippocampal head, under the uncus; part of the limbic system.",
+      "neighbours": ["hippocampus", "temporal-lobe", "uncus", "lateral ventricle (inferior horn)", "optic tract (superior)"]
+    },
+    "connections": {
+      "inputs": ["Sensory and association cortex", "Thalamus (fast, crude threat signal)", "Hippocampus (context)"],
+      "outputs": ["Hypothalamus (autonomic/endocrine response)", "Periaqueductal grey and brainstem defence systems", "Prefrontal cortex and basal ganglia"],
+      "pathways": ["Ventral amygdalofugal pathway", "Stria terminalis (to septal/hypothalamic targets)", "Papez circuit interactions"]
+    },
+    "bloodSupply": "Anterior choroidal artery and unco-amygdalar branches of the posterior cerebral artery.",
+    "clinical": [
+      {
+        "title": "Fear auras in temporal lobe epilepsy",
+        "description": "Seizures arising near the amygdala often begin with sudden fear, déjà vu or epigastric rising sensations — valuable localising clues."
+      },
+      {
+        "title": "Urbach–Wiethe disease",
+        "description": "Calcification of both amygdalae leaves patients unable to recognise fearful expressions and, remarkably, unafraid in real danger — as documented in the famous case 'SM'."
+      },
+      {
+        "title": "Klüver–Bucy syndrome",
+        "description": "Bilateral amygdala removal (experimental, or rare human cases) produces placidity, indiscriminate oral exploration, hypersexuality and visual agnosia."
+      }
+    ],
+    "surgicalNotes": "The amygdala is resected in standard mesial temporal epilepsy surgery; the anterior choroidal artery and optic tract run immediately superior/lateral — over-resection upward risks visual field loss, and the uncus defines the lateral entry landmark in transsylvian approaches.",
+    "related": ["hippocampus", "temporal-lobe", "hypothalamus", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (emotion and amygdala chapters)",
+      "Purves et al., Neuroscience, 6th ed.",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["fear", "emotion", "anxiety", "kluver", "urbach", "seizure aura", "fight or flight", "ptsd", "face recognition"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [24, -10, 21], "size": [7, 9, 11] },
+        { "shape": "sphere", "position": [-24, -10, 21], "size": [7, 9, 11] }
+      ]
+    }
+  },
+  {
+    "id": "hypothalamus",
+    "name": "Hypothalamus",
+    "synonyms": ["(part of the diencephalon)"],
+    "latin": "Hypothalamus",
+    "category": "deep",
+    "color": "#e0855f",
+    "tagline": "Quarter-sized survival controller: temperature, hunger, thirst, sleep, hormones, autonomic tone.",
+    "function": {
+      "summary": "The hypothalamus keeps the body's internal world stable (homeostasis) — regulating temperature, hunger, thirst, sleep–wake timing, stress responses and the entire endocrine system through the pituitary gland.",
+      "detailed": "Organised into four rostrocaudal regions with named nuclei: the preoptic/anterior region handles heat loss and sleep promotion; the supraoptic/paraventricular nuclei release ADH and oxytocin and drive the sympathetic stress response; the tuberal region contains the arcuate nucleus (feeding hormones) — lateral hypothalamus is the 'hunger centre', ventromedial the 'satiety centre'; the posterior/mammillary region supports thermogenesis and memory circuits (Papez loop). It reads body state from blood temperature, osmolality and hormone levels — its capillaries are fenestrated outside the blood–brain barrier — and commands the body via the autonomic nervous system and the pituitary portal system. The suprachiasmatic nucleus above the optic chiasm is the master circadian clock, synchronised daily by retinal light input."
+    },
+    "location": {
+      "description": "Below the thalamus, forming the floor and lower side walls of the third ventricle; bounded by the optic chiasm in front, mammillary bodies behind, and the pituitary stalk beneath.",
+      "neighbours": ["thalamus", "third-ventricle", "optic chiasm", "pituitary gland", "brainstem"]
+    },
+    "connections": {
+      "inputs": ["Limbic system (amygdala via stria terminalis, hippocampus via fornix)", "Retina (suprachiasmatic nucleus)", "Brainstem autonomic nuclei", "Blood-borne signals (circumventricular organs)"],
+      "outputs": ["Pituitary gland (neural and hormonal control)", "Brainstem and spinal autonomic centres", "Thalamus (mammillothalamic tract)", "Broad cortical arousal projections"],
+      "pathways": ["Mammillothalamic tract", "Fornix (termination)", "Median eminence–portal system", "Hypothalamospinal autonomic tract"]
+    },
+    "bloodSupply": "Perforating branches of the circle of Willis — anterior communicating/anterior cerebral (superior group), posterior communicating and posterior cerebral (inferior group).",
+    "clinical": [
+      {
+        "title": "Diabetes insipidus",
+        "description": "Damage to the supraoptic/paraventricular nuclei or stalk (surgery, trauma, tumours) abolishes ADH release — copious dilute urine and unquenchable thirst."
+      },
+      {
+        "title": "Thermoregulation failure",
+        "description": "Anterior lesions cause hyperthermia; posterior lesions cause poikilothermia (body temperature drifts with the environment) — classic in third-ventricular tumour surgery."
+      },
+      {
+        "title": "Korsakoff amnesia",
+        "description": "Thiamine deficiency in alcoholism damages the mammillary bodies and adjacent hypothalamus, producing devastating inability to form new memories."
+      },
+      {
+        "title": "Sellar region tumours",
+        "description": "Craniopharyngiomas and hypothalamic gliomas present in children with growth failure, DI and visual field cuts; in adults with hypopituitarism and weight change."
+      }
+    ],
+    "surgicalNotes": "Endoscopic and transsphenoidal corridors must identify the optic chiasm, stalk and mammillary bodies; stalk perforators are preserved to avoid DI and hypopituitarism. Third-ventriculostomy (ETV) intentionally fenestrates the tuber cinereum floor — a standard landmark.",
+    "related": ["thalamus", "third-ventricle", "amygdala", "brainstem"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (hypothalamus and autonomic chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed. (diencephalon)",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["hunger", "thirst", "temperature", "sleep", "circadian", "diabetes insipidus", "hormones", "korsakoff", "appetite", "pituitary", "adh", "homeostasis"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, -3, -1], "size": [9, 7, 12] }]
+    }
+  },
+  {
+    "id": "caudate",
+    "name": "Caudate nucleus",
+    "synonyms": ["(part of the striatum)"],
+    "latin": "Nucleus caudatus",
+    "category": "deep",
+    "color": "#9a7fd9",
+    "tagline": "C-shaped striatal hub for goal-directed action — shrinks in Huntington's disease.",
+    "function": {
+      "summary": "The caudate is the association-part of the striatum: it integrates cortical plans with dopamine signals to gate which actions and thoughts get released — and it is the structure that atrophies in Huntington's disease.",
+      "detailed": "Its head bulges into the frontal horn of the lateral ventricle, its body rides along the ventricle under the corpus callosum, and its tail curves down into the temporal lobe to meet the amygdala. Like the putamen, it receives glutamatergic cortical input and dopaminergic input from the substantia nigra, but it is wired preferentially to prefrontal and limbic circuits — supporting habit formation, action selection based on goals, and motivated behaviour. Output flows to globus pallidus and substantia nigra pars reticulata, balancing direct (facilitatory) and indirect (inhibitory) pathways that set the threshold for initiating movement and thought."
+    },
+    "location": {
+      "description": "Curving around the lateral ventricles on each side: head in the wall of the frontal horn, body along the ventricular floor, tail in the roof of the inferior temporal horn.",
+      "neighbours": ["lateral-ventricle", "putamen (separated by the internal capsule anteriorly)", "thalamus", "corpus-callosum"]
+    },
+    "connections": {
+      "inputs": ["Prefrontal, limbic and association cortex", "Substantia nigra pars compacta (dopamine)", "Intralaminar thalamic nuclei"],
+      "outputs": ["Globus pallidus external segment", "Substantia nigra pars reticulata", "Back to prefrontal thalamo-cortical loops"],
+      "pathways": ["Direct and indirect basal ganglia loops", "Prefronto-caudato-thalamic circuits"]
+    },
+    "bloodSupply": "Head: recurrent artery of Heubner and medial lenticulostriate branches; body/tail: lateral lenticulostriate and anterior choroidal branches.",
+    "clinical": [
+      {
+        "title": "Huntington disease",
+        "description": "Progressive caudate (especially head) atrophy — visible on MRI as widening of the frontal horns — precedes chorea, psychiatric change and cognitive decline."
+      },
+      {
+        "title": "Abulia after caudate infarct",
+        "description": "Small caudate strokes classically cause apathy, reduced spontaneity and dysarthria — reflecting its prefrontal loop role."
+      },
+      {
+        "title": "OCD and Tourette circuits",
+        "description": "Caudate hyperactivity features in obsessive-compulsive disorder circuits; it is a node considered in neuromodulation for refractory cases."
+      }
+    ],
+    "surgicalNotes": "Intraventricular approaches meet the caudate head in the floor of the frontal horn; subependymal veins draining it must be protected to avoid venous infarction. Its head is a stereotactic landmark for anterior internal capsule targets.",
+    "related": ["putamen", "globus-pallidus", "lateral-ventricle", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (basal ganglia chapters)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["basal ganglia", "huntington", "chorea", "striatum", "dopamine", "abulia", "ocd", "habit"],
+    "placeholder": {
+      "parts": [
+        { "shape": "capsule", "position": [15, 8, 5], "size": [5, 30, 0], "rotation": [90, 0, 0] },
+        { "shape": "capsule", "position": [-15, 8, 5], "size": [5, 30, 0], "rotation": [90, 0, 0] }
+      ]
+    }
+  },
+  {
+    "id": "putamen",
+    "name": "Putamen",
+    "synonyms": ["(part of the striatum and lentiform nucleus)"],
+    "latin": "Putamen",
+    "category": "deep",
+    "color": "#7f9fd9",
+    "tagline": "Largest basal ganglia nucleus — the gate that turns intention into movement.",
+    "function": {
+      "summary": "The putamen is the motor part of the striatum: it receives a somatotopic map of the cortex and, with the globus pallidus, converts intentions into appropriately scaled, initiated movements.",
+      "detailed": "Lying lateral to the globus pallidus (together forming the lentiform nucleus) and separated from the insula by the external capsule/claustrum, it receives massive somatotopic cortical input plus dopamine from the substantia nigra. In the direct pathway, D1-expressing striatal neurons inhibit GPi, releasing the thalamus to facilitate movement; the indirect pathway via GPe does the opposite. The motor loop runs putamen → GPi → VL thalamus → premotor/SMA. Because its perforating arteries are the classic site of hypertensive haemorrhage, the putamen is also the most surgically relevant deep grey structure."
+    },
+    "location": {
+      "description": "Lateral half of the lentiform nucleus on each side, deep to the insula, between the external capsule and the globus pallidus.",
+      "neighbours": ["globus-pallidus", "insula", "internal capsule", "caudate", "thalamus"]
+    },
+    "connections": {
+      "inputs": ["Sensorimotor cortex (somatotopic)", "Substantia nigra pars compacta (dopamine)", "Intralaminar thalamus"],
+      "outputs": ["Globus pallidus (both segments)", "Substantia nigra pars reticulata"],
+      "pathways": ["Direct pathway (D1)", "Indirect pathway (D2)", "Motor loop through VL thalamus"]
+    },
+    "bloodSupply": "Lateral lenticulostriate arteries from the M1 segment — Charcot's 'arteries of cerebral haemorrhage'.",
+    "clinical": [
+      {
+        "title": "Hypertensive basal ganglia haemorrhage",
+        "description": "The commonest spontaneous deep brain bleed starts in the putamen/capsule: sudden contralateral hemiplegia, gaze deviation toward the lesion, and often depressed consciousness."
+      },
+      {
+        "title": "Movement disorder signatures",
+        "description": "Putaminal atrophy and the 'slit' hyperintensity mark multiple system atrophy; Wilson disease and dystonia also produce characteristic putaminal changes."
+      }
+    ],
+    "surgicalNotes": "Stereotactic aspiration of putaminal haemorrhage minimises capsule traversal; lenticulostriate perforators define the safe plane. Pallidal DBS targets (GPi) lie immediately medial, reached through the putamen's plane.",
+    "related": ["globus-pallidus", "caudate", "insula", "thalamus"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed.",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (basal ganglia vascular anatomy)"
+    ],
+    "keywords": ["basal ganglia", "haemorrhage", "charcot", "striatum", "parkinson", "wilson", "dystonia", "msa", "lentiform"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [24, 1, 3], "size": [8, 12, 18] },
+        { "shape": "sphere", "position": [-24, 1, 3], "size": [8, 12, 18] }
+      ]
+    }
+  },
+  {
+    "id": "globus-pallidus",
+    "name": "Globus pallidus",
+    "synonyms": ["pallidum", "GPi/GPe"],
+    "latin": "Globus pallidus",
+    "category": "deep",
+    "color": "#c9d97f",
+    "tagline": "Basal ganglia output gate — and the standard DBS target for Parkinson's and dystonia.",
+    "function": {
+      "summary": "The globus pallidus is the pale output gate of the basal ganglia: it tonically brakes movement until the striatum lifts the brake; its internal segment is the main deep-brain-stimulation target for Parkinson's disease and dystonia.",
+      "detailed": "Divided into external (GPe) and internal (GPi) segments by the medial medullary lamina. GPe participates in the indirect pathway, netting inhibition onto movement; GPi provides the final basal ganglia output via the ansa lenticularis and lenticular fasciculus to the ventral lateral/anterior thalami and the pedunculopontine nucleus. In Parkinson's disease, loss of striatal dopamine over-activates GPi, over-inhibiting thalamo-cortical motor drive — high-frequency DBS or lesioning of GPi restores movement. It is called 'pale' for its low vascularity on cut section versus the striatum."
+    },
+    "location": {
+      "description": "Medial half of the lentiform nucleus on each side, between the putamen laterally and the internal capsule/thalamus medially.",
+      "neighbours": ["putamen", "internal capsule", "thalamus", "optic tract (inferior to GPi)"]
+    },
+    "connections": {
+      "inputs": ["Striatum (caudate/putamen)", "Subthalamic nucleus (glutamatergic, excitatory)", "Substantia nigra"],
+      "outputs": ["Ventral lateral and anterior thalamic nuclei (via ansa lenticularis/lenticular fasciculus)", "Pedunculopontine nucleus"],
+      "pathways": ["Ansa lenticularis", "Lenticular fasciculus (field H2)", "Thalamic fasciculus (field H1)"]
+    },
+    "bloodSupply": "Medial and lateral lenticulostriate branches plus anterior choroidal artery branches.",
+    "clinical": [
+      {
+        "title": "Parkinsonian rigidity",
+        "description": "Excessive GPi firing underlies the bradykinesia and rigidity of Parkinson's disease; GPi DBS markedly reduces drug-induced dyskinesia and dystonia."
+      },
+      {
+        "title": "Fahr disease",
+        "description": "Idiopathic basal ganglia calcification preferentially strikes the globus pallidus, producing movement disorders and cognitive decline."
+      }
+    ],
+    "surgicalNotes": "GPi DBS: microelectrode recording identifies high-frequency pallidal cells; the optic tract lies immediately inferior — visual flashes indicate too-low leads; the internal capsule forms the medial boundary. Ansa lenticularis loops below the capsule, relevant for pallidotomy corridors.",
+    "related": ["putamen", "caudate", "thalamus", "brainstem"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (basal ganglia)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches"
+    ],
+    "keywords": ["gpi", "gpe", "dbs", "dystonia", "parkinson", "ansa lenticularis", "fahr", "pallidotomy", "basal ganglia"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [17, 1, 2], "size": [6, 9, 14] },
+        { "shape": "sphere", "position": [-17, 1, 2], "size": [6, 9, 14] }
+      ]
+    }
+  },
+  {
+    "id": "lateral-ventricle",
+    "name": "Lateral ventricles",
+    "synonyms": ["first and second ventricles"],
+    "latin": "Ventriculi laterales",
+    "category": "ventricles",
+    "color": "#6ec3e8",
+    "tagline": "Paired C-shaped CSF cavities — where most cerebrospinal fluid is made.",
+    "function": {
+      "summary": "The lateral ventricles are paired, C-shaped cavities inside each hemisphere; their choroid plexus produces the bulk of cerebrospinal fluid, which flows through the foramina of Monro into the third ventricle.",
+      "detailed": "Each ventricle has five parts: frontal horn (bounded by caudate head laterally, corpus callosum in front and septum pellucidum medially), body (callosum roof, thalamus floor), atrium/trigone where the choroid plexus is largest (glomus), occipital horn, and inferior horn reaching into the temporal lobe with the hippocampus forming its floor. Choroid plexus lines body, atrium and inferior horn. CSF produced here circulates through Monro → third ventricle → aqueduct → fourth ventricle → subarachnoid space. Enlargement without obstruction means tissue loss (hydrocephalus ex vacuo, as in Alzheimer's)."
+    },
+    "location": {
+      "description": "Within each cerebral hemisphere, arcing from the frontal lobe over the thalamus down into the temporal lobe, under the corpus callosum.",
+      "neighbours": ["corpus-callosum", "caudate", "thalamus", "hippocampus", "third-ventricle (via foramen of Monro)"]
+    },
+    "connections": {
+      "inputs": ["CSF from choroid plexus"],
+      "outputs": ["Foramina of Monro → third ventricle"],
+      "pathways": ["CSF circulation circuit"]
+    },
+    "bloodSupply": "Choroid plexus: anterior choroidal artery (inferior horn/anterior body) and posterior choroidal branches of the PCA (atrium/body).",
+    "clinical": [
+      {
+        "title": "Obstructive hydrocephalus",
+        "description": "A colloid cyst at the foramina of Monro blocks both ventricles symmetrically — episodic headaches, drop attacks, sudden death risk; ventricles balloon while the third/fourth stay small."
+      },
+      {
+        "title": "Germinal matrix haemorrhage",
+        "description": "In premature infants, fragile vessels near the caudate head bleed into the frontal horn — a common cause of neonatal intraventricular haemorrhage and posthaemorrhagic hydrocephalus."
+      },
+      {
+        "title": "Ex vacuo dilatation",
+        "description": "Ventricles enlarge passively as brain tissue is lost (dementias, post-stroke) — distinguishing from true raised-pressure hydrocephalus matters before shunting."
+      }
+    ],
+    "surgicalNotes": "Standard entry corridors: middle frontal gyrus for the frontal horn, superior parietal lobule for the atrium, superior temporal/superior insular sulcal routes for the inferior horn. Protect the fornix (memory), caudate veins, and the choroid plexus (bleeding); endoscopic septostomy creates bilateral access.",
+    "related": ["third-ventricle", "corpus-callosum", "caudate", "hippocampus"],
+    "references": [
+      "Snell, Clinical Neuroanatomy, 8th ed. (ventricles and CSF)",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (intraventricular anatomy)"
+    ],
+    "keywords": ["csf", "hydrocephalus", "monro", "colloid cyst", "choroid plexus", "shunt", "ventriculostomy", "glomus"],
+    "placeholder": {
+      "parts": [
+        { "shape": "capsule", "position": [9, 9, -4], "size": [5, 38, 0], "rotation": [90, 0, 0] },
+        { "shape": "capsule", "position": [-9, 9, -4], "size": [5, 38, 0], "rotation": [90, 0, 0] },
+        { "shape": "capsule", "position": [15, -6, 18], "size": [3.5, 16, 0], "rotation": [90, 0, 0] },
+        { "shape": "capsule", "position": [-15, -6, 18], "size": [3.5, 16, 0], "rotation": [90, 0, 0] }
+      ]
+    }
+  },
+  {
+    "id": "third-ventricle",
+    "name": "Third ventricle",
+    "synonyms": [],
+    "latin": "Ventriculus tertius",
+    "category": "ventricles",
+    "color": "#7fd0e8",
+    "tagline": "Midline slit between the thalami — every drop of CSF from the lateral ventricles funnels through here.",
+    "function": {
+      "summary": "The third ventricle is the narrow midline cavity between the two thalami; it receives CSF from both lateral ventricles and passes it through the cerebral aqueduct to the fourth ventricle.",
+      "detailed": "Its lateral walls are the thalami (often joined by the interthalamic adhesion); the floor is hypothalamus — optic chiasm, tuber cinereum and mammillary bodies; the roof carries tela choroidea with its own choroid plexus; the front wall is the lamina terminalis. Because it is a true bottleneck, tumours here (colloid cysts at the Monro end, craniopharyngiomas from the floor) obstruct CSF early. Endoscopic third ventriculostomy deliberately punctures the tuber cinereum to bypass aqueductal obstruction."
+    },
+    "location": {
+      "description": "Midline, between the thalami, extending from the foramina of Monro in front to the cerebral aqueduct behind, above the pituitary region.",
+      "neighbours": ["thalamus", "hypothalamus", "lateral-ventricle", "fourth-ventricle", "optic chiasm"]
+    },
+    "connections": {
+      "inputs": ["Both lateral ventricles via foramina of Monro"],
+      "outputs": ["Cerebral aqueduct → fourth ventricle"],
+      "pathways": ["CSF circulation circuit"]
+    },
+    "bloodSupply": "Choroid plexus from posterior choroidal arteries; walls fed by circle-of-Willis perforators.",
+    "clinical": [
+      {
+        "title": "Colloid cyst",
+        "description": "Benign cyst at the Monro end causes positional headaches, drop attacks and acute hydrocephalus; surgical removal (microsurgical or endoscopic) is curative."
+      },
+      {
+        "title": "ETV success landmark",
+        "description": "Third ventriculostomy treats aqueductal stenosis by creating a hole in the floor — its safety depends on recognising the mammillary bodies and basilar artery below."
+      }
+    ],
+    "surgicalNotes": "Approaches: interhemispheric transcallosal or transcortical routes to the Monro region. Know the floor anatomy cold — mammillary bodies posterior, optic chiasm and internal carotid/basilar relations anterior — before any fenestration.",
+    "related": ["lateral-ventricle", "thalamus", "hypothalamus", "fourth-ventricle"],
+    "references": [
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (third ventricle)"
+    ],
+    "keywords": ["csf", "monro", "aqueduct", "colloid cyst", "etv", "hydrocephalus", "lamina terminalis"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, 0, -3], "size": [3, 10, 14] }]
+    }
+  },
+  {
+    "id": "fourth-ventricle",
+    "name": "Fourth ventricle",
+    "synonyms": [],
+    "latin": "Ventriculus quartus",
+    "category": "ventricles",
+    "color": "#90d8e8",
+    "tagline": "Tent between brainstem and cerebellum — CSF exits the brain's interior here.",
+    "function": {
+      "summary": "The fourth ventricle is the tent-shaped cavity between the dorsal brainstem and cerebellum; through its three openings, CSF finally leaves the ventricular system for the subarachnoid space.",
+      "detailed": "Its floor is the rhomboid fossa — the dorsal pons and medulla carrying critical nuclei (facial colliculus, vagal and hypoglossal trigones, area postrema); its roof is the superior/inferior medullary velum and cerebellar vermis. CSF enters from the aqueduct and exits through the midline foramen of Magendie (into cisterna magna) and the paired lateral foramina of Luschka (into the cerebellopontine angle). Childhood tumours — medulloblastoma and ependymoma — classically fill it, causing obstructive hydrocephalus and cerebellar signs."
+    },
+    "location": {
+      "description": "Posterior fossa, in front of the cerebellum and behind the pons and upper medulla, continuous above with the aqueduct and below with the central canal.",
+      "neighbours": ["brainstem", "cerebellum", "third-ventricle (via aqueduct)", "cisterna magna (via Magendie)"]
+    },
+    "connections": {
+      "inputs": ["Cerebral aqueduct from third ventricle"],
+      "outputs": ["Foramen of Magendie (midline)", "Foramina of Luschka (lateral) → subarachnoid space"],
+      "pathways": ["CSF circulation circuit"]
+    },
+    "bloodSupply": "Choroid plexus from PICA branches; floor supplied by vertebrobasilar perforators.",
+    "clinical": [
+      {
+        "title": "Obstructive hydrocephalus in children",
+        "description": "Midline posterior fossa tumours (medulloblastoma, ependymoma) block the outflow — morning headaches, vomiting, ataxia; often needing shunt or ETV before tumour surgery."
+      },
+      {
+        "title": "Facial colliculus lesion",
+        "description": "A small dorsal pontine lesion near the floor causes ipsilateral gaze palsy (CN VI) with facial weakness (CN VII fibres looping around the abducens nucleus) — a localising gem."
+      }
+    ],
+    "surgicalNotes": "The midline suboccipital telovelar approach opens the ventricle by lifting the tonsil and dissecting the tela choroidea; facial colliculus and vagal trigone mapping protects the floor; watch PICA and vermian veins during entry.",
+    "related": ["brainstem", "cerebellum", "third-ventricle", "lateral-ventricle"],
+    "references": [
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (fourth ventricle)",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["csf", "magendie", "luschka", "medulloblastoma", "ependymoma", "facial colliculus", "hydrocephalus", "rhomboid fossa"],
+    "placeholder": {
+      "parts": [{ "shape": "sphere", "position": [0, -20, -46], "size": [10, 8, 12] }]
+    }
+  },
+  {
+    "id": "internal-capsule",
+    "name": "Internal capsule",
+    "synonyms": ["projection fibre system"],
+    "latin": "Capsula interna",
+    "category": "tracts",
+    "color": "#e8dcc0",
+    "tagline": "The brain's fibre funnel — every motor command and sensory relay squeezes through this thin white-matter sheet.",
+    "function": {
+      "summary": "The internal capsule is a compact fan of projection fibres between the cortex and the rest of the CNS: all corticospinal, corticobulbar and thalamocortical traffic passes through it, which is why millimetre-scale lesions here cause dramatic deficits.",
+      "detailed": "V-shaped on axial section: the anterior limb (between caudate head and putamen) carries frontopontine and prefrontal thalamocortical fibres; the genu carries corticobulbar fibres for the face; the posterior limb (between thalamus medially and lentiform nucleus laterally) carries the corticospinal tract somatotopically (arm anterior to leg), then sensory thalamocortical fibres, with the optic and auditory radiations fanning behind in the retrolenticular and sublenticular parts. Its blood supply comes from small perforators (lenticulostriate, anterior choroidal) — lacunar infarcts here produce devastating but circumscribed syndromes such as pure motor hemiplegia."
+    },
+    "location": {
+      "description": "Deep in each hemisphere, between the thalamus and caudate medially and the lentiform nucleus laterally, fanning out superiorly into the corona radiata.",
+      "neighbours": ["thalamus", "caudate", "putamen", "globus-pallidus", "corticospinal-tract"]
+    },
+    "connections": {
+      "inputs": ["Motor and premotor cortex", "Somatosensory association cortex", "Thalamic nuclei (reciprocal)"],
+      "outputs": ["Brainstem motor nuclei (corticobulbar)", "Spinal cord (corticospinal)", "Cortex (thalamic afferents)"],
+      "pathways": ["Corticospinal tract", "Corticobulbar fibres", "Thalamocortical radiations", "Optic and auditory radiations (retrolenticular/sublenticular)"]
+    },
+    "bloodSupply": "Lenticulostriate branches of the MCA (posterior limb), recurrent artery of Heubner (anterior limb), anterior choroidal artery (genu/posterior limb inferiorly).",
+    "clinical": [
+      {
+        "title": "Pure motor hemiplegia",
+        "description": "A tiny lacunar infarct in the posterior limb/genu causes equally severe weakness of face, arm and leg on one side — with no sensory loss or cognitive deficit, because only motor fibres are packed here."
+      },
+      {
+        "title": "Pure sensory stroke",
+        "description": "Lacunar damage to the thalamocortical sensory fibres produces hemianaesthesia without weakness — one of the classic lacunar syndromes."
+      },
+      {
+        "title": "Capsular warning syndrome",
+        "description": "Repetitive stereotyped transient hemipareses from perforator disease of the capsule — a frequent warning of impending completed stroke."
+      }
+    ],
+    "surgicalNotes": "Stereotactic and DBS trajectories bend to avoid the capsule; tractography (DTI) maps its corticospinal component before any deep-seated tumour or haematoma evacuation. Evacuating putaminal haemorrhage chooses the trans-sylvian or parietal corridor precisely to spare the posterior limb.",
+    "related": ["corticospinal-tract", "thalamus", "putamen", "globus-pallidus", "caudate"],
+    "references": [
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Duus, Topical Diagnosis in Neurology",
+      "Kandel et al., Principles of Neural Science, 6th ed."
+    ],
+    "keywords": ["genu", "posterior limb", "lacunar", "pure motor stroke", "projection fibres", "corona radiata"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [13, 2, 1], "size": [2.5, 8, 16] },
+        { "shape": "sphere", "position": [-13, 2, 1], "size": [2.5, 8, 16] }
+      ]
+    }
+  },
+  {
+    "id": "corticospinal-tract",
+    "name": "Corticospinal tract",
+    "synonyms": ["pyramidal tract"],
+    "latin": "Tractus corticospinalis",
+    "category": "tracts",
+    "color": "#e8a06a",
+    "tagline": "The brain's main motor cable — cortex to spinal cord, crossing at the pyramids.",
+    "function": {
+      "summary": "The corticospinal tract is the principal pathway for voluntary movement: fibres from motor cortex descend through the internal capsule, cerebral peduncles, pons and medullary pyramids, cross at the decussation, and reach spinal motor neurons.",
+      "detailed": "Roughly a third of fibres arise from the primary motor cortex (including the giant Betz cells), with the rest from premotor and somatosensory areas — carrying both commands and sensory gating. Fibres converge from the corona radiata into the internal capsule posterior limb, occupy the middle three-fifths of the cerebral peduncle, scatter into bundles through the pons, gather again as the medullary pyramid, and decussate about 85% in the caudal medulla to form the lateral corticospinal tract; the uncrossed remainder forms the small anterior tract. Somatotopy is preserved throughout. The lesion pattern points to the level: cortex (face+arm predominant, with cortical signs), capsule (dense hemiplegia), brainstem (crossed deficits), cord (ipsilateral weakness below the level with segmental signs)."
+    },
+    "location": {
+      "description": "Runs from the precentral cortex through the corona radiata and internal capsule, down the ventral brainstem (peduncles, pons, pyramids), crossing at the caudal medulla into the lateral columns of the spinal cord.",
+      "neighbours": ["precentral-gyrus", "internal-capsule", "brainstem", "thalamus"]
+    },
+    "connections": {
+      "inputs": ["Primary motor cortex (Betz cells)", "Premotor and supplementary motor cortex", "Primary somatosensory cortex"],
+      "outputs": ["Spinal cord intermediate zone and anterior horn interneurons", "Spinal motor neurons (indirect, mostly)"],
+      "pathways": ["Internal capsule (posterior limb)", "Cerebral peduncle", "Medullary pyramid", "Pyramidal decussation", "Lateral corticospinal tract"]
+    },
+    "bloodSupply": "Lenticulostriate (capsule), basilar paramedian perforators (pons), vertebral and anterior spinal arteries (pyramids and decussation).",
+    "clinical": [
+      {
+        "title": "Upper motor neuron signs",
+        "description": "Damage anywhere along the tract produces spastic weakness, hyperreflexia, clonus and a Babinski sign — the tract is the anatomical basis of the 'pyramidal' syndrome."
+      },
+      {
+        "title": "Wallerian degeneration",
+        "description": "After a capsular or cortical infarct, the tract below the lesion shrinks and brightens on follow-up MRI — visible proof of axonal disintegration along the pathway."
+      },
+      {
+        "title": "Alternating brainstem deficits",
+        "description": "Brainstem lesions combine tract weakness on one side with cranial nerve palsies on the other (Weber, Millard-Gubler), because the tract runs with the nuclei."
+      }
+    ],
+    "surgicalNotes": "Preoperative DTI tractography maps the tract's position in every deep tumour case; MEP monitoring warns of subcortical damage during resections. In foramen magnum and clival approaches the pyramids and decussation define the danger zone; the safe-entry zones of the brainstem are chosen specifically to avoid it.",
+    "related": ["precentral-gyrus", "ba4", "internal-capsule", "brainstem"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed.",
+      "Duus, Topical Diagnosis in Neurology",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["pyramidal", "motor", "hemiplegia", "decussation", "babinski", "umn", "wallerian", "betz"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [3, 0, 0], "path": [[10, 30, 5], [8, 18, 2], [7, 5, -4], [7, -12, -18], [6, -26, -30]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [3, 0, 0], "path": [[-10, 30, 5], [-8, 18, 2], [-7, 5, -4], [-7, -12, -18], [-6, -26, -30]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[6, -26, -30], [3, -30, -36], [0, -32, -40]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[-6, -26, -30], [-3, -30, -36], [0, -32, -40]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[0, -32, -40], [0, -40, -44], [0, -50, -46]] }
+      ]
+    }
+  },
+  {
+    "id": "arcuate-fasciculus",
+    "name": "Arcuate fasciculus",
+    "synonyms": ["(long segment of the superior longitudinal fasciculus)"],
+    "latin": "Fasciculus arcuatus",
+    "category": "tracts",
+    "color": "#d9b3e0",
+    "tagline": "The repetition pathway — fibre bridge from Wernicke's comprehension to Broca's production.",
+    "function": {
+      "summary": "The arcuate fasciculus is the white-matter bridge linking Wernicke's area to Broca's area; it carries word forms and speech programs between comprehension and production, and is the pathway interrupted in conduction aphasia.",
+      "detailed": "Classic model: a long segment arching around the insula directly connects temporal and frontal language cortex; indirect segments route through the inferior parietal lobule (Geschwind's territory), where meaning is attached. The bundle is strongly left-dominant in most people (visible with DTI). Cutting or infarcting the long segment yields conduction aphasia — fluent speech, good comprehension, but broken repetition with phonemic paraphasias the patient keeps correcting. It also participates in articulatory rehearsal and verbal working memory."
+    },
+    "location": {
+      "description": "Curves around the insula within each hemisphere, sweeping from the posterior superior temporal region, up and over the Sylvian fissure, forward to the inferior frontal gyrus.",
+      "neighbours": ["broca-area", "wernicke-area", "insula", "angular-gyrus"]
+    },
+    "connections": {
+      "inputs": ["Wernicke's region (word forms)"],
+      "outputs": ["Broca's area (articulatory programs)", "Inferior parietal lobule (indirect segments)"],
+      "pathways": ["Superior longitudinal fasciculus system"]
+    },
+    "bloodSupply": "MCA territory — supplied indirectly via the cortex and deep white-matter branches it traverses (insular and opercular perforators).",
+    "clinical": [
+      {
+        "title": "Conduction aphasia",
+        "description": "Damage to the long segment produces disproportionate repetition failure: patients speak fluently, understand well, but cannot repeat phrases, producing phonemic mangles they visibly struggle to fix."
+      },
+      {
+        "title": "Verbal working memory impairment",
+        "description": "Lesions here disturb articulatory rehearsal — patients lose the ability to hold strings of numbers or words 'in mind'."
+      }
+    ],
+    "surgicalNotes": "In dominant-hemisphere tumour surgery the arcuate is mapped by stimulation during speech tasks; subcortical resection margins are set to spare the bundle, and tractography confirms its course around the insula preoperatively.",
+    "related": ["broca-area", "wernicke-area", "angular-gyrus", "insula"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (language networks)",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["repetition", "conduction aphasia", "language pathway", "slf", "working memory", "paraphasia"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [3, 0, 0], "path": [[-33, -5, -14], [-38, 4, -2], [-40, 9, 12], [-38, 4, 28]] }
+      ]
+    }
+  },
+  {
+    "id": "optic-radiation",
+    "name": "Optic radiation",
+    "synonyms": ["geniculocalcarine tract"],
+    "latin": "Radiatio optica",
+    "category": "tracts",
+    "color": "#7fd9c9",
+    "tagline": "Visual fibre fan from thalamus to cortex — Meyer's loop makes temporal surgery risky.",
+    "function": {
+      "summary": "The optic radiation carries the retinotopic visual map from the lateral geniculate nucleus to primary visual cortex; its anterior fibres (Meyer's loop) hook forward into the temporal lobe, where damage causes characteristic quadrant vision loss.",
+      "detailed": "Three bundles leave the LGN: the anterior bundle (Meyer's loop) sweeps anteroinferiorly into the temporal lobe carrying the contralateral superior visual field — damaged in temporal lobectomy, causing a 'pie in the sky' quadrantanopia; the central bundle travels through the external capsule; the posterior bundle runs deep in the parietal and occipital white matter (sagittal stratum) carrying the inferior field and macula. Fibres maintain retinotopy throughout, so the site of a lesion predicts the exact visual field defect."
+    },
+    "location": {
+      "description": "Fans from the lateral geniculate body through the temporal, parietal and occipital white matter of each hemisphere, terminating in the calcarine cortex.",
+      "neighbours": ["ba17", "thalamus", "temporal-lobe", "occipital-lobe", "hippocampus"]
+    },
+    "connections": {
+      "inputs": ["Lateral geniculate nucleus (and a small extrageniculate component from the superior colliculus/pulvinar)"],
+      "outputs": ["Primary visual cortex (BA17)"],
+      "pathways": ["Retrolenticular and sublenticular parts of the internal capsule", "Sagittal stratum"]
+    },
+    "bloodSupply": "Anterior choroidal artery (Meyer's loop region), middle cerebral artery branches (temporal/parietal segment), posterior cerebral artery branches (occipital segment).",
+    "clinical": [
+      {
+        "title": "Superior quadrantanopia",
+        "description": "Temporal lobe lesions or surgery cutting Meyer's loop blind the contralateral upper quadrant of both eyes — the classic post-lobectomy field defect."
+      },
+      {
+        "title": "Complete hemianopia",
+        "description": "Parietal or deep white-matter damage to the whole radiation blinds the entire contralateral half-field — distinguishable from optic tract lesions by preserved pupillary responses."
+      }
+    ],
+    "surgicalNotes": "The distance from the temporal pole to Meyer's loop varies (~4–6 cm) — a dominant factor in planning dominant temporal resections; tractography quantifies the margin. The sagittal stratum bundles radiation, inferior longitudinal fasciculus and callosal fibres together deep to the atrium.",
+    "related": ["ba17", "thalamus", "temporal-lobe", "occipital-lobe"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (visual pathways)",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (temporal white matter)",
+      "Snell, Clinical Neuroanatomy, 8th ed."
+    ],
+    "keywords": ["meyer's loop", "quadrantanopia", "visual field", "geniculocalcarine", "sagittal stratum", "hemianopia"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [3, 0, 0], "path": [[13, -3, -8], [19, -9, 3], [21, -3, -20], [16, 3, -42], [12, 3, -55]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [3, 0, 0], "path": [[-13, -3, -8], [-19, -9, 3], [-21, -3, -20], [-16, 3, -42], [-12, 3, -55]] }
+      ]
+    }
+  },
+  {
+    "id": "fornix",
+    "name": "Fornix",
+    "synonyms": ["hippocampal output tract"],
+    "latin": "Fornix",
+    "category": "tracts",
+    "color": "#c9b47f",
+    "tagline": "The memory highway — hippocampus to mammillary bodies, heart of the Papez circuit.",
+    "function": {
+      "summary": "The fornix is the fibre bundle carrying hippocampal output to the mammillary bodies, anterior thalamus and septal nuclei — the connective core of the Papez memory circuit; damaging it impairs forming new memories.",
+      "detailed": "Axons from hippocampal pyramidal cells gather as the fimbria along the hippocampus, become the crus under the splenium of the corpus callosum, join across the midline (hippocampal commissure) as the body arching above the thalamus under the corpus callosum, and split into columns descending in front of the interventricular foramen to terminate on the mammillary bodies, with direct branches to the anterior thalamic nuclei and septal area. The circuit hippocampus → fornix → mammillary bodies → anterior thalamus → cingulate → entorhinal cortex (Papez) is the loop that files conscious memories; it is vulnerable in colloid cyst surgery, and its damage produces anterograde amnesia."
+    },
+    "location": {
+      "description": "Arching under the corpus callosum in the midline, forming the upper medial wall of the inferior horn and the roof of the third ventricle region, between the lateral ventricles.",
+      "neighbours": ["hippocampus", "corpus-callosum", "thalamus", "lateral-ventricle", "third-ventricle"]
+    },
+    "connections": {
+      "inputs": ["Hippocampus (subiculum and CA1)"],
+      "outputs": ["Mammillary bodies", "Anterior thalamic nuclei", "Septal nuclei and hypothalamus"],
+      "pathways": ["Papez circuit", "Mammillothalamic tract (continuation)"]
+    },
+    "bloodSupply": "Perforators of the posterior cerebral and anterior choroidal arteries along its course.",
+    "clinical": [
+      {
+        "title": "Surgical amnesia",
+        "description": "Colloid cyst removal or third-ventricle work that injures the columns or body of the fornix — even one side — can cause dense anterograde amnesia out of proportion to the benign pathology."
+      },
+      {
+        "title": "Transient global amnesia",
+        "description": "The transient MRI changes in the mammillary bodies/fornix region support a temporary circuit dysfunction theory for this striking syndrome of pure memory blackout."
+      }
+    ],
+    "surgicalNotes": "Intraventricular approaches must identify the fornix forming the anterior border of the foramen of Monro; bilateral manipulation is the highest risk. Callosotomy and interhemispheric routes traverse its crus region.",
+    "related": ["hippocampus", "hypothalamus", "thalamus", "corpus-callosum"],
+    "references": [
+      "Kandel et al., Principles of Neural Science, 6th ed. (memory systems)",
+      "Snell, Clinical Neuroanatomy, 8th ed.",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (intraventricular anatomy)"
+    ],
+    "keywords": ["papez", "memory", "amnesia", "mammillary", "fimbria", "crus", "columns", "limbic"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[25, -13, 8], [17, 3, 2], [11, 8, -2], [5, 3, -6], [1, -2, -7]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[-25, -13, 8], [-17, 3, 2], [-11, 8, -2], [-5, 3, -6], [-1, -2, -7]] }
+      ]
+    }
+  },
+  {
+    "id": "circle-of-willis",
+    "name": "Circle of Willis",
+    "synonyms": ["circulus arteriosus cerebri"],
+    "latin": "Circulus arteriosus cerebri (Willisii)",
+    "category": "vessels",
+    "color": "#e05a5a",
+    "tagline": "The brain's arterial roundabout — collateral ring under the hypothalamus where aneurysms love to form.",
+    "function": {
+      "summary": "The circle of Willis is a ring of arteries around the optic chiasm and hypothalamus connecting the two internal carotid arteries and the basilar artery — allowing collateral flow so a blocked inflow can be partially compensated from another.",
+      "detailed": "Assembled from the paired A1 segments joined by the anterior communicating artery, the M1 segments, the posterior communicating arteries joining to the P1 segments of the posterior cerebral arteries, all fed by the two internal carotids and the basilar tip. Only about half of people have a 'complete' ring — hypoplastic or absent components are common, which is why collateral capacity varies so much between patients. Its branch points are the favourite sites of saccular (berry) aneurysms; rupture causes subarachnoid haemorrhage. Its tiny perforators supply the hypothalamus, optic chiasm and pituitary stalk — and are unforgiving of surgical mishandling."
+    },
+    "location": {
+      "description": "In the suprasellar and interpeduncular cisterns, surrounding the optic chiasm and the inferior surface of the hypothalamus, in front of the midbrain.",
+      "neighbours": ["hypothalamus", "optic chiasm", "brainstem", "anterior-cerebral-artery", "middle-cerebral-artery", "posterior-cerebral-artery"]
+    },
+    "connections": {
+      "inputs": ["Internal carotid arteries (both)", "Basilar artery (terminal)"],
+      "outputs": ["Anterior cerebral arteries", "Middle cerebral arteries", "Posterior cerebral arteries", "Small perforating branches"],
+      "pathways": ["Anterior communicating artery (cross-flow)", "Posterior communicating arteries (carotid–basilar cross-flow)"]
+    },
+    "bloodSupply": "This is arterial anatomy itself — perfused by the internal carotids and vertebrobasilar system.",
+    "clinical": [
+      {
+        "title": "Subarachnoid haemorrhage",
+        "description": "Rupture of a berry aneurysm (most often at the anterior communicating artery) produces thunderclap headache, meningism and depressed consciousness — the feared presentation of the circle's weak points."
+      },
+      {
+        "title": "Painful third nerve palsy",
+        "description": "A posterior communicating artery aneurysm expanding at the uncal notch compresses CN III — sudden ptosis with a blown pupil is a surgical emergency even before rupture."
+      },
+      {
+        "title": "Collateral capacity",
+        "description": "In internal carotid occlusion, cross-flow through the ring determines symptoms; a hypoplastic segment converts a silent occlusion into a major stroke."
+      }
+    ],
+    "surgicalNotes": "The pterional approach exposes the circle in sequence: carotid, A1/AComm, M1, then PComm and PCA. Clipping aneurysms demands control of perforators (hypothalamic, recurrent artery of Heubner) and awareness of the dome's relationship to the arachnoid membranes of the chiasmatic cistern.",
+    "related": ["anterior-cerebral-artery", "middle-cerebral-artery", "posterior-cerebral-artery", "basilar-artery", "hypothalamus"],
+    "references": [
+      "Snell, Clinical Neuroanatomy, 8th ed. (blood supply)",
+      "Rhoton, Cranial Anatomy and Surgical Approaches (circle of Willis)",
+      "Duus, Topical Diagnosis in Neurology"
+    ],
+    "keywords": ["aneurysm", "subarachnoid haemorrhage", "berry", "collateral", "communicating artery", "thunderclap"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[6, -3, 8], [16, -3, 4], [20, -4, -1], [15, -6, -6], [9, -8, -12], [0, -9, -16], [-9, -8, -12], [-15, -6, -6], [-20, -4, -1], [-16, -3, 4], [-6, -3, 8], [0, -2, 9]] }
+      ]
+    }
+  },
+  {
+    "id": "anterior-cerebral-artery",
+    "name": "Anterior cerebral artery",
+    "synonyms": ["ACA"],
+    "latin": "Arteria cerebri anterior",
+    "category": "vessels",
+    "color": "#f5a54f",
+    "tagline": "Medial-surface artery — the leg and foot areas live in its territory.",
+    "function": {
+      "summary": "The ACA supplies the medial surface of each hemisphere — including the leg and foot regions of the motor and sensory strips, the corpus callosum and the medial frontal lobe — so its infarcts knock out the leg first.",
+      "detailed": "From the internal carotid, the A1 segment runs to the anterior communicating artery; the A2 continues over the callosum as the pericallosal and callosomarginal branches, reaching back to the parieto-occipital region. The recurrent artery of Heubner branches off near the communicating artery to supply the caudate head and anterior capsule. Infarcts produce contralateral leg-predominant weakness and sensory loss (the homunculus' medial strip), urinary incontinence and abulia with medial frontal damage, grasp reflexes, and — with corpus callosum involvement — apraxia and disconnection signs. Bilateral medial frontal infarction (one ACA supplying both) causes profound mutism and akinetic states."
+    },
+    "location": {
+      "description": "Ascends in front of the optic chiasm, curves over the corpus callosum within the interhemispheric fissure, running from the frontal pole back to the parieto-occipital region.",
+      "neighbours": ["circle-of-willis", "corpus-callosum", "frontal-lobe", "parietal-lobe"]
+    },
+    "connections": {
+      "inputs": ["Internal carotid artery"],
+      "outputs": ["Pericallosal and callosomarginal branches", "Recurrent artery of Heubner", "Medial lenticulostriate perforators"],
+      "pathways": ["Anterior communicating artery (to contralateral ACA)"]
+    },
+    "bloodSupply": "Branch of the internal carotid; its own territory covers the medial surface and a strip of the superior convexity.",
+    "clinical": [
+      {
+        "title": "Leg-predominant hemiparesis",
+        "description": "Contralateral leg weakness with relative arm/face sparing — the opposite pattern of an MCA stroke — localises to the ACA territory's paracentral lobule."
+      },
+      {
+        "title": "Abulia and incontinence",
+        "description": "Medial frontal and cingulate infarcts cause apathy, reduced speech output, and urinary incontinence without awareness."
+      }
+    ],
+    "surgicalNotes": "Interhemispheric approaches track the pericallosal arteries along the callosum — bridging veins and the vessels themselves limit early exposure; aneurysms of the AComm complex are approached through the same window with attention to Heubner's artery.",
+    "related": ["circle-of-willis", "corpus-callosum", "frontal-lobe", "parietal-lobe"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Rhoton, Cranial Anatomy and Surgical Approaches"],
+    "keywords": ["aca", "leg weakness", "abulia", "incontinence", "pericallosal", "heubner", "paracentral"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [2, 0, 0], "path": [[2, -2, 9], [3, 8, 2], [2, 22, -8], [2, 18, -30], [3, 10, -45], [2, 6, -56]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2, 0, 0], "path": [[-2, -2, 9], [-3, 8, 2], [-2, 22, -8], [-2, 18, -30], [-3, 10, -45], [-2, 6, -56]] }
+      ]
+    }
+  },
+  {
+    "id": "middle-cerebral-artery",
+    "name": "Middle cerebral artery",
+    "synonyms": ["MCA"],
+    "latin": "Arteria cerebri media",
+    "category": "vessels",
+    "color": "#e04a4a",
+    "tagline": "The workhorse artery — most of the lateral hemisphere, most of clinical stroke.",
+    "function": {
+      "summary": "The MCA supplies most of the lateral cerebral surface — motor strip, Broca's and Wernicke's areas, the insula — plus deep structures through its lenticulostriate perforators; it accounts for the majority of ischaemic strokes and hypertensive deep haemorrhages.",
+      "detailed": "The M1 segment runs laterally in the Sylvian fissure, giving off the lateral lenticulostriate arteries (Charcot's 'arteries of cerebral haemorrhage' to the putamen/capsule) before dividing into M2 divisions on the insula, then cortical branches (M3/M4) over the convexity. The superior division supplies frontal speech and face/arm motor cortex: infarction gives expressive aphasia with face-arm weakness, eye deviation toward the lesion. The inferior division supplies temporal-parietal language: receptive aphasia and neglect (right hemisphere). Complete M1 occlusion combines everything — dense hemiplegia, global aphasia, gaze deviation — with risk of malignant oedema and herniation."
+    },
+    "location": {
+      "description": "Runs from the carotid terminus laterally along the Sylvian fissure, branching over the insula and out onto the lateral convexity of the hemisphere.",
+      "neighbours": ["circle-of-willis", "insula", "broca-area", "wernicke-area", "precentral-gyrus"]
+    },
+    "connections": {
+      "inputs": ["Internal carotid artery (terminal)"],
+      "outputs": ["Lateral lenticulostriate perforators", "Superior and inferior divisions (M2)", "Cortical branches (M3/M4)"],
+      "pathways": ["Feeds superficial cortical territories and the deep putamino-capsular territory"]
+    },
+    "bloodSupply": "Terminal branch of the internal carotid.",
+    "clinical": [
+      {
+        "title": "Classic large-territory stroke",
+        "description": "Face-and-arm-predominant hemiparesis, gaze deviation toward the lesion, and aphasia (dominant) or neglect (nondominant) — the MCA is the everyday artery of the stroke unit."
+      },
+      {
+        "title": "Hypertensive deep haemorrhage",
+        "description": "Rupture of a lenticulostriate artery bleeds into the putamen/capsule — sudden hemiplegia, often with depressed consciousness from mass effect."
+      }
+    ],
+    "surgicalNotes": "The transsylvian (pterional) corridor works along the M1–M2 segments for aneurysms, insular lesions and haematoma evacuation; the perforators off M1 are the unforgivable structure — their loss causes hemiplegia even when the parent artery is saved.",
+    "related": ["circle-of-willis", "insula", "broca-area", "wernicke-area", "internal-capsule"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Rhoton, Cranial Anatomy and Surgical Approaches"],
+    "keywords": ["mca", "stroke", "aphasia", "neglect", "lenticulostriate", "charcot", "gaze deviation", "haemorrhage"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[16, -3, 2], [24, -2, 6], [33, 0, 2], [38, 1, -8], [33, 5, -18]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.5, 0, 0], "path": [[-16, -3, 2], [-24, -2, 6], [-33, 0, 2], [-38, 1, -8], [-33, 5, -18]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[33, 0, 2], [30, 10, 0], [26, 18, -2]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[-33, 0, 2], [-30, 10, 0], [-26, 18, -2]] }
+      ]
+    }
+  },
+  {
+    "id": "posterior-cerebral-artery",
+    "name": "Posterior cerebral artery",
+    "synonyms": ["PCA"],
+    "latin": "Arteria cerebri posterior",
+    "category": "vessels",
+    "color": "#a04ad9",
+    "tagline": "Occipital, temporal-medial and thalamic supply — hemianopia and thalamic pain live here.",
+    "function": {
+      "summary": "The PCA supplies the occipital cortex (vision), the medial temporal structures (hippocampus) and much of the thalamus; its infarcts cause hemianopia, memory disturbance and the burning thalamic pain syndromes.",
+      "detailed": "From the basilar tip, the P1 segments (joined by the posterior communicators) run around the midbrain (P2, ambient segment) to the occipital lobe (P3/P4), where the calcarine branch feeds primary visual cortex. Thalamoperforator and thalamogeniculate branches supply the thalamus — with the notorious anatomical variant in which one paramedian artery serves both sides. Territory infarcts: homonymous hemianopia (with macular sparing), pure amnestic syndromes from hippocampal/paramedian thalamic involvement, hypersomnia with vertical gaze palsy, Dejerine-Roussy pain after lateral thalamic (thalamogeniculate) infarcts, and peduncular hallucinosis from midbrain branches."
+    },
+    "location": {
+      "description": "Curves from the basilar tip around the midbrain through the ambient cistern, reaching the occipital lobe beneath the splenium and along the calcarine sulcus.",
+      "neighbours": ["circle-of-willis", "thalamus", "ba17", "occipital-lobe", "hippocampus"]
+    },
+    "connections": {
+      "inputs": ["Basilar artery (terminal, P1)", "Posterior communicating artery (P1–P2 junction)"],
+      "outputs": ["Calcarine and parieto-occipital branches", "Thalamoperforator and thalamogeniculate branches", "Anterior/middle/posterior hippocampal arteries"],
+      "pathways": ["Supplies the visual and memory systems' vascular territory"]
+    },
+    "bloodSupply": "Terminal branch of the basilar artery.",
+    "clinical": [
+      {
+        "title": "Homonymous hemianopia",
+        "description": "Occipital (calcarine) infarction blinds the opposite half-field in both eyes, often with macular sparing from dual supply at the pole."
+      },
+      {
+        "title": "Paramedian thalamic syndrome",
+        "description": "A single embolus to the variant bilateral thalamoperforator artery produces sudden hypersomnia, vertical gaze palsy and amnesia — a memorable localising triad."
+      },
+      {
+        "title": "Top of the basilar",
+        "description": "Embolic occlusion at the basilar tip hitting both PCAs causes combinations of coma, visual abnormalities and hallucinosis."
+      }
+    ],
+    "surgicalNotes": "Approaches to PCA aneurysms and occipital lesions run through the occipital-interhemispheric or pterional-transsylvian windows; the P2 ambient segment hugs the tentorial edge where the trochlear nerve travels — both structures define the corridor.",
+    "related": ["ba17", "thalamus", "occipital-lobe", "hippocampus", "basilar-artery"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Rhoton, Cranial Anatomy and Surgical Approaches"],
+    "keywords": ["pca", "hemianopia", "thalamic pain", "dejerine", "calcarine", "amnesia", "hypersomnia", "hallucinosis"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [2, 0, 0], "path": [[8, -8, -16], [11, -9, -26], [10, -6, -38], [8, -1, -50], [6, 3, -58]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2, 0, 0], "path": [[-8, -8, -16], [-11, -9, -26], [-10, -6, -38], [-8, -1, -50], [-6, 3, -58]] }
+      ]
+    }
+  },
+  {
+    "id": "basilar-artery",
+    "name": "Basilar artery",
+    "synonyms": [],
+    "latin": "Arteria basilaris",
+    "category": "vessels",
+    "color": "#d94a7a",
+    "tagline": "The brainstem's lifeline — total occlusion means locked-in syndrome or death.",
+    "function": {
+      "summary": "The basilar artery, formed by the union of the vertebral arteries on the clivus, supplies the entire brainstem and cerebellum, ending as the posterior cerebral arteries; its occlusion is among the most lethal strokes in medicine.",
+      "detailed": "Ascends ventral to the pons, giving off the AICA and superior cerebellar arteries, paramedian and short circumferential perforators to the pons, and ending at the midbrain as the PCAs. Progressive thrombosis produces crescendo warning TIAs then coma; complete ventral pontine infarction with tegmental sparing leaves a fully conscious patient able to move only the eyes (locked-in syndrome). Embolic occlusion at the tip ('top of the basilar') hits midbrain and thalamus — vertical gaze palsy, pupillary changes, hypersomnia. Treatment windows for thrombectomy are life-or-death; brainstem strokes resist compensation because perforators have no collateral supply."
+    },
+    "location": {
+      "description": "In the prepontine cistern on the clivus, from the vertebral junction at the pontomedullary junction up to the interpeduncular cistern.",
+      "neighbours": ["brainstem", "circle-of-willis", "posterior-cerebral-artery", "cerebellum"]
+    },
+    "connections": {
+      "inputs": ["Vertebral arteries (both)"],
+      "outputs": ["AICA and superior cerebellar arteries", "Pontine perforators (paramedian and circumferential)", "Posterior cerebral arteries (terminal)"],
+      "pathways": ["Feeds the entire posterior circulation"]
+    },
+    "bloodSupply": "Union of the vertebral arteries.",
+    "clinical": [
+      {
+        "title": "Locked-in syndrome",
+        "description": "Ventral pontine infarction spares consciousness and vertical eye movements but abolishes speech, facial and limb movement — patients communicate by eye code; awareness of this prevents catastrophic misdiagnosis."
+      },
+      {
+        "title": "Crescendo posterior-circulation TIAs",
+        "description": "Repeating vertigo, diplopia and ataxia from progressive basilar stenosis — a prelude to devastating infarction; urgent imaging and endovascular referral are mandatory."
+      }
+    ],
+    "surgicalNotes": "Clival and transsphenoidal extended approaches end at the basilar — its perforators define the far limit of safe dissection. Aneurysms of the basilar tip are approached through the pterional or subtemporal routes with careful perforator handling.",
+    "related": ["brainstem", "circle-of-willis", "posterior-cerebral-artery", "cerebellum"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["locked in", "basilar", "vertebral", "posterior circulation", "coma", "thrombectomy", "top of the basilar"],
+    "placeholder": {
+      "parts": [
+        { "shape": "capsule", "position": [0, -17, -24], "size": [2.5, 16, 0] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.8, 0, 0], "path": [[10, -26, -36], [5, -25, -33], [2, -22, -29]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.8, 0, 0], "path": [[-10, -26, -36], [-5, -25, -33], [-2, -22, -29]] }
+      ]
+    }
+  },
+  {
+    "id": "superior-sagittal-sinus",
+    "name": "Superior sagittal sinus",
+    "synonyms": ["SSS"],
+    "latin": "Sinus sagittalis superior",
+    "category": "vessels",
+    "color": "#4a7ad9",
+    "tagline": "The great venous gutter along the midline — where CSF returns to blood.",
+    "function": {
+      "summary": "The superior sagittal sinus is the largest venous channel of the brain, running along the attached edge of the falx from front to back, collecting cortical veins and draining into the transverse sinuses; arachnoid granulations along it reabsorb cerebrospinal fluid into the bloodstream.",
+      "detailed": "Begins near the foramen cecum, enlarges as it runs posteriorly in the falx cerebri's margin, and ends at the confluence of sinuses (torcular Herophili). It receives the superior cerebral veins (including the vein of Trolard) and the bridging veins — torn in head trauma, producing subdural haematoma. Its lateral lacunae house the arachnoid granulations through which CSF passes into venous blood; obstruction (thrombosis) raises intracranial pressure: headache, papilloedema, seizures, venous infarction with haemorrhage. Risk factors include pregnancy, oral contraceptives, dehydration, hypercoagulable states and infection."
+    },
+    "location": {
+      "description": "Midline, in the attached border of the falx cerebri along the inner surface of the skull from the frontal region to the occipital confluence.",
+      "neighbours": ["falx cerebri", "frontal-lobe", "parietal-lobe", "arachnoid granulations"]
+    },
+    "connections": {
+      "inputs": ["Superior cerebral veins (bridging veins)", "Venous lacunae with arachnoid granulations"],
+      "outputs": ["Confluence of sinuses → transverse sinuses"],
+      "pathways": ["CSF reabsorption circuit (granulations → venous blood)"]
+    },
+    "bloodSupply": "Venous structure itself; dural supply from meningeal arteries.",
+    "clinical": [
+      {
+        "title": "Cerebral venous sinus thrombosis",
+        "description": "Thrombosis of the sinus (or its tributaries) causes progressive headache, papilloedema, seizures and haemorrhagic venous infarcts — treatable with anticoagulation, and easily missed if not considered."
+      },
+      {
+        "title": "Subdural haematoma source",
+        "description": "Traumatic tearing of bridging veins entering the sinus — especially in the elderly and alcohol misuse with atrophic brains — produces subdural collections."
+      }
+    ],
+    "surgicalNotes": "Parasagittal and interhemispheric surgery plans around the sinus: bridging veins entering it are counted and preserved (never sacrificing more than necessary), the anterior third of the sinus may be sacrificed if required, and the posterior two-thirds must never be ligated. Bone work along the midline risks catastrophic sinus bleeding.",
+    "related": ["corpus-callosum", "frontal-lobe", "parietal-lobe", "lateral-ventricle"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Rhoton, Cranial Anatomy and Surgical Approaches (venous system)"],
+    "keywords": ["venous sinus", "thrombosis", "bridging veins", "arachnoid granulations", "csf absorption", "subdural", "torcular"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [3.5, 0, 0], "path": [[0, 42, -56], [0, 49, -25], [0, 51, 5], [0, 49, 35], [0, 43, 57], [0, 37, 64]] }
+      ]
+    }
+  },
+  {
+    "id": "cn1-olfactory",
+    "name": "CN I — Olfactory nerve",
+    "synonyms": ["olfactory nerve"],
+    "latin": "Nervus olfactorius",
+    "category": "cranial-nerves",
+    "color": "#c9c94a",
+    "tagline": "Smell — the only cranial nerve projecting straight to cortex, no thalamus required.",
+    "function": {
+      "summary": "The olfactory nerve carries smell from the nasal mucosa through the cribriform plate to the olfactory bulb, with unique direct connections to limbic cortex — which is why odours trigger memory and emotion so powerfully.",
+      "detailed": "Unmyelinated axons of olfactory receptor neurons (true CNS-extension fibres) pass through the cribriform plate of the ethmoid to synapse in glomeruli of the olfactory bulb; second-order neurons form the olfactory tract, stopping in the piriform cortex and amygdala without a thalamic relay — the only sensory system to do so. Fibres continuously regenerate from the mucosa's basal cells. Anosmia is often dismissed but is clinically loaded: post-traumatic shearing of fibres at the cribriform plate, subfrontal meningioma, COVID and early Parkinson's/Alzheimer's. CSF rhinorrhoea through a cribriform defect smells of CSF leaking — a surgical red flag."
+    },
+    "location": {
+      "description": "From the olfactory epithelium in the roof of the nasal cavity, through the cribriform plate, to the olfactory bulbs and tracts lying on the orbital surface of the frontal lobes.",
+      "neighbours": ["frontal-lobe", "cribriform plate", "optic chiasm"]
+    },
+    "connections": {
+      "inputs": ["Olfactory receptor neurons (nasal mucosa)"],
+      "outputs": ["Piriform (primary olfactory) cortex", "Amygdala and entorhinal cortex", "Orbitofrontal cortex (via indirect routes)"],
+      "pathways": ["Olfactory bulb → tract → piriform cortex (no thalamic relay)"]
+    },
+    "bloodSupply": "Anterior and posterior ethmoidal arteries; bulb/tract fed by ACA and fronto-orbital branches.",
+    "clinical": [
+      {
+        "title": "Anosmia after head trauma",
+        "description": "Shearing of the fine fibres at the cribriform plate — often with CSF rhinorrhoea; smell may not return because central axons lack the regeneration support of the mucosa."
+      },
+      {
+        "title": "Subfrontal mass sign",
+        "description": "Olfactory groove meningiomas present with progressive unilateral then bilateral anosmia — often unnoticed until behavioural change from frontal compression brings the patient to attention (Foster Kennedy pattern)."
+      }
+    ],
+    "surgicalNotes": "Subfrontal and transcribriform approaches sacrifice or protect the bulbs depending on tumour side; endoscopic endonasal work identifies the cribriform plate for skull-base reconstruction to prevent CSF leak and ascending meningitis.",
+    "related": ["frontal-lobe", "amygdala", "temporal-lobe"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed. (olfaction)", "Snell, Clinical Neuroanatomy, 8th ed."],
+    "keywords": ["smell", "anosmia", "cribriform", "csf leak", "piriform", "kallmann", "parkinson smell"],
+    "placeholder": {
+      "parts": [
+        { "shape": "sphere", "position": [10, 8, 52], "size": [4, 3, 6] },
+        { "shape": "sphere", "position": [-10, 8, 52], "size": [4, 3, 6] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[10, 8, 52], [9, 14, 58], [8, 20, 61]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[-10, 8, 52], [-9, 14, 58], [-8, 20, 61]] }
+      ]
+    }
+  },
+  {
+    "id": "cn2-optic",
+    "name": "CN II — Optic nerve",
+    "synonyms": ["optic nerve"],
+    "latin": "Nervus opticus",
+    "category": "cranial-nerves",
+    "color": "#e8e8a0",
+    "tagline": "Vision's cable — actually a brain tract wearing a nerve's name.",
+    "function": {
+      "summary": "The optic nerve carries retinal ganglion cell axons to the chiasm; it is a CNS tract (myelinated by oligodendrocytes), which is why it is attacked by multiple sclerosis and cannot regenerate after transection.",
+      "detailed": "About 1.2 million ganglion cell axons converge on the disc, pass through the lamina cribrosa, and run within the dural sheath (with subarachnoid space around it — papilloedema reflects raised ICP transmitted here) to the optic chiasm. There, nasal fibres decussate (crossing fibres are damaged first by pituitary tumours → bitemporal hemianopia) and temporal fibres continue ipsilaterally as the optic tracts to the LGN, with a few fibres branching to pretectal nuclei for pupillary reflexes. Field defects map precisely to lesion site: central scotoma (optic neuritis), altitudinal loss (ischaemic optic neuropathy), bitemporal (chiasmal compression), homonymous (retrochiasmal)."
+    },
+    "location": {
+      "description": "From the back of each eye through the optic canal, converging at the chiasm above the pituitary gland and below the hypothalamus.",
+      "neighbours": ["pituitary gland", "hypothalamus", "internal carotid arteries", "ba17 (via LGN)"]
+    },
+    "connections": {
+      "inputs": ["Retinal ganglion cells"],
+      "outputs": ["Lateral geniculate nuclei", "Pretectal nuclei (pupillary reflex)", "Superior colliculus"],
+      "pathways": ["Optic chiasm (nasal decussation)", "Optic tracts", "Optic radiation (continuation)"]
+    },
+    "bloodSupply": "Ophthalmic artery branches; central retinal artery within the nerve; chiasm fed by circle-of-Willis branches.",
+    "clinical": [
+      {
+        "title": "Optic neuritis",
+        "description": "Painful central visual loss with colour desaturation in a young adult — the classic first presentation of multiple sclerosis; the nerve's CNS myelin is the target."
+      },
+      {
+        "title": "Bitemporal hemianopia",
+        "description": "Pituitary macroadenoma compressing the chiasm's crossing fibres — patients bump into doorframes on both sides; endocrine symptoms usually coexist."
+      },
+      {
+        "title": "Papilloedema",
+        "description": "Raised intracranial pressure transmits through the nerve's subarachnoid sheath to the disc — swelling here is a window on the intracranial compartment."
+      }
+    ],
+    "surgicalNotes": "Transsphenoidal and pterional approaches identify the nerve and chiasm early; the nerve's dural sheath and ophthalmic artery define the apex of the orbit in decompression for Graves' orbitopathy and sheath tumours.",
+    "related": ["ba17", "thalamus", "occipital-lobe", "hypothalamus"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed. (vision)", "Snell, Clinical Neuroanatomy, 8th ed."],
+    "keywords": ["vision", "optic neuritis", "multiple sclerosis", "bitemporal hemianopia", "papilloedema", "chiasm", "field defect"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.2, 0, 0], "path": [[14, 3, 60], [11, 0, 38], [6, -1, 18], [2, -1, 13]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2.2, 0, 0], "path": [[-14, 3, 60], [-11, 0, 38], [-6, -1, 18], [-2, -1, 13]] }
+      ]
+    }
+  },
+  {
+    "id": "cn3-oculomotor",
+    "name": "CN III — Oculomotor nerve",
+    "synonyms": ["oculomotor nerve"],
+    "latin": "Nervus oculomotorius",
+    "category": "cranial-nerves",
+    "color": "#9fd94a",
+    "tagline": "Moves most of the eye, lifts the lid, and shrinks the pupil — the herniation nerve.",
+    "function": {
+      "summary": "The oculomotor nerve supplies four of six extraocular muscles, the levator palpebrae (eyelid), and carries parasympathetic fibres for pupillary constriction and accommodation — sudden third-nerve palsy is the classic sign of uncal herniation or posterior communicating aneurysm.",
+      "detailed": "Its nucleus complex sits in the midbrain (extraocular subnuclei plus the Edinger-Westphal preganglionic parasympathetic group). Fibres exit between the cerebral peduncles, pass between the posterior cerebral and superior cerebellar arteries (a pinch point for aneurysms), run beside the posterior communicating artery, skirt the temporal lobe's uncus, and traverse the cavernous sinus to the superior orbital fissure. Parasympathetic fibres travel on the nerve's surface — so compressive lesions (aneurysm, herniation) blow the pupil early, while microvascular ischaemic palsies typically spare the pupil. A palsy shows as the 'down and out' eye, ptosis, and a dilated sluggish pupil."
+    },
+    "location": {
+      "description": "Exits the midbrain's interpeduncular fossa, runs forward beneath the free tentorial edge beside the posterior communicating artery, through the cavernous sinus to the orbit.",
+      "neighbours": ["brainstem", "circle-of-willis", "amygdala (uncus)", "pituitary gland (cavernous sinus)"]
+    },
+    "connections": {
+      "inputs": ["Cortex via corticonuclear fibres", "Vestibular and visual reflex circuits"],
+      "outputs": ["Medial/superior/inferior rectus, inferior oblique, levator palpebrae", "Ciliary ganglion → sphincter pupillae and ciliary muscle"],
+      "pathways": ["Interpeduncular fossa → tentorial notch → cavernous sinus → superior orbital fissure"]
+    },
+    "bloodSupply": "Perforators of the PCA/SCA region and vasa nervorum along the cavernous segment.",
+    "clinical": [
+      {
+        "title": "Pupil-involving third palsy",
+        "description": "Sudden ptosis with a dilated pupil means compression: posterior communicating aneurysm or uncal herniation — both require immediate imaging and, in herniation, instant decompression."
+      },
+      {
+        "title": "Pupil-sparing palsy",
+        "description": "Painless palsy with normal pupils in a hypertensive/diabetic patient suggests microvascular infarction of the nerve's core, recovering over months."
+      }
+    ],
+    "surgicalNotes": "The nerve is identified in the interpeduncular cistern during aneurysm surgery (PComm and basilar tip); the tentorial edge and uncus relationship guides herniation pathology; cavernous sinus work maps its inferior position.",
+    "related": ["brainstem", "circle-of-willis", "amygdala", "cn2-optic"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology", "Rhoton, Cranial Anatomy and Surgical Approaches"],
+    "keywords": ["ptosis", "blown pupil", "diplopia", "herniation", "edinger-westphal", "down and out", "aneurysm"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.8, 0, 0], "path": [[0, -5, -10], [6, -5, -2], [10, -3, 12], [12, -1, 38], [13, 0, 55]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.8, 0, 0], "path": [[0, -5, -10], [-6, -5, -2], [-10, -3, 12], [-12, -1, 38], [-13, 0, 55]] }
+      ]
+    }
+  },
+  {
+    "id": "cn4-trochlear",
+    "name": "CN IV — Trochlear nerve",
+    "synonyms": ["trochlear nerve"],
+    "latin": "Nervus trochlearis",
+    "category": "cranial-nerves",
+    "color": "#7fd97f",
+    "tagline": "The tiny crossed nerve that turns the eye down-and-in — and the one injured in severe whiplash.",
+    "function": {
+      "summary": "The trochlear nerve supplies only the superior oblique muscle — intorting and depressing the eye — and is unique: it exits the dorsal brainstem, is entirely crossed, and innervates the opposite eye.",
+      "detailed": "Its small motor nucleus sits at the midbrain's lower level; fibres decussate completely in the anterior medullary velum and emerge behind the inferior colliculi, then wrap around the brainstem's lateral side, run in the cavernous sinus and enter the orbit through the superior orbital fissure outside the muscle cone. Its long, thin, exposed course makes it the cranial nerve most commonly damaged in severe closed head trauma. A palsy produces vertical (and torsional) diplopia, worst looking down and away, with a compensatory head tilt away from the weak side (Bielschowsky sign)."
+    },
+    "location": {
+      "description": "Exits the dorsal midbrain below the inferior colliculus, curves around the brainstem, passes the cavernous sinus and enters the orbit.",
+      "neighbours": ["brainstem", "cerebellum (anterior medullary velum)", "cn3-oculomotor"]
+    },
+    "connections": {
+      "inputs": ["Corticonuclear and vestibular inputs to its nucleus"],
+      "outputs": ["Superior oblique muscle (contralateral)"],
+      "pathways": ["Complete decussation in the anterior medullary velum"]
+    },
+    "bloodSupply": "Perforators around the midbrain and cavernous vasa nervorum.",
+    "clinical": [
+      {
+        "title": "Post-traumatic vertical diplopia",
+        "description": "Bilateral fourth-nerve palsies after major head injury — the long dorsal course makes it vulnerable; patients present with a distinctive zigzag head posture."
+      },
+      {
+        "title": "Isolated vertical diplopia",
+        "description": "Decompensated congenital or acquired trochlear palsy — head tilt away from the affected side, worse on contralateral gaze and ipsilateral tilt."
+      }
+    ],
+    "surgicalNotes": "Identified running along the tentorial edge (below CN III) in petroclival and tentorial approaches — its thin calibre makes it easy to overlook and hard to reconstruct; the pineal region approach passes its exit zone.",
+    "related": ["brainstem", "cerebellum", "cn3-oculomotor"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["superior oblique", "vertical diplopia", "head tilt", "bielschowsky", "trauma", "crossed"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.3, 0, 0], "path": [[5, -9, -18], [10, -10, -4], [11, -8, 10], [12, -5, 30]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.3, 0, 0], "path": [[-5, -9, -18], [-10, -10, -4], [-11, -8, 10], [-12, -5, 30]] }
+      ]
+    }
+  },
+  {
+    "id": "cn5-trigeminal",
+    "name": "CN V — Trigeminal nerve",
+    "synonyms": ["trigeminal nerve", "fifth nerve"],
+    "latin": "Nervus trigeminus",
+    "category": "cranial-nerves",
+    "color": "#e0d94a",
+    "tagline": "Face sensation in three branches plus chewing — and the nerve of facial pain.",
+    "function": {
+      "summary": "The trigeminal nerve carries all sensation from the face via three divisions (V1 ophthalmic, V2 maxillary, V3 mandibular) and drives the muscles of mastication; it also supplies the afferent limb of the corneal reflex.",
+      "detailed": "Four brainstem nuclei: the mesencephalic nucleus (proprioception from jaw), main sensory nucleus (discriminative touch, in the pons), the long spinal trigeminal nucleus (pain and temperature, descending to upper cervical cord — explaining why medullary lesions spare touch but destroy facial pain sense in an 'onion-skin' pattern), and the motor nucleus. The large sensory root leaves the lateral pons to the Gasserian ganglion in Meckel's cave; divisions exit via the superior orbital fissure, foramen rotundum and foramen ovale. The corneal reflex afferent runs in V1 (efferent is VII) — its loss means the eye is at risk of anaesthetic corneal ulceration."
+    },
+    "location": {
+      "description": "Emerges from the lateral mid-pons, expands as the Gasserian (trigeminal) ganglion in Meckel's cave of the petrous apex, with three divisions radiating to the face.",
+      "neighbours": ["brainstem", "cerebellum", "cn7-facial", "middle cranial fossa (Meckel's cave)"]
+    },
+    "connections": {
+      "inputs": ["Facial, oral and meningeal sensory receptors", "Cortex (motor control)"],
+      "outputs": ["Muscles of mastication (V3) — masseter, temporalis, pterygoids", "Tensor tympani, tensor veli palatini", "Trigeminothalamic projections to VPM"],
+      "pathways": ["Spinal trigeminal tract", "Trigeminal lemniscus", "Corneal reflex arc (V afferent → VII efferent)"]
+    },
+    "bloodSupply": "Branches of the internal carotid (cavernous) and petrous/middle meningeal vessels along its course.",
+    "clinical": [
+      {
+        "title": "Trigeminal neuralgia",
+        "description": "Electric-shock facial pain in a division, typically from vascular compression (superior cerebellar artery) at the root entry zone — treatable medically, then by microvascular decompression or rhizotomy."
+      },
+      {
+        "title": "Corneal anaesthesia",
+        "description": "V1 loss removes the corneal reflex afferent — numb eye, absent blink, risk of neurotrophic ulceration; test all three divisions with cotton wool in any suspected CPA or cavernous lesion."
+      }
+    ],
+    "surgicalNotes": "Microvascular decompression via the retrosigmoid approach separates compressive vessels from the root entry zone; percutaneous radiofrequency rhizotomy targets foramen ovale. Meckel's cave and the petrous apex are the surgical landmarks for skull-base approaches.",
+    "related": ["brainstem", "cerebellum", "cn7-facial"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology", "Rhoton, Cranial Anatomy and Surgical Approaches"],
+    "keywords": ["facial pain", "trigeminal neuralgia", "corneal reflex", "mastication", "gasserian", "meckel", "tic douloureux"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [2, 0, 0], "path": [[9, -6, -22], [12, -5, -8], [13, -4, 8]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [2, 0, 0], "path": [[-9, -6, -22], [-12, -5, -8], [-13, -4, 8]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[13, -4, 8], [12, -2, 30], [12, 0, 50]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[-13, -4, 8], [-12, -2, 30], [-12, 0, 50]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[13, -4, 8], [14, -6, 28], [14, -8, 48]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[-13, -4, 8], [-14, -6, 28], [-14, -8, 48]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[13, -4, 8], [15, -10, 25], [16, -14, 40]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[-13, -4, 8], [-15, -10, 25], [-16, -14, 40]] }
+      ]
+    }
+  },
+  {
+    "id": "cn6-abducens",
+    "name": "CN VI — Abducens nerve",
+    "synonyms": ["abducens nerve"],
+    "latin": "Nervus abducens",
+    "category": "cranial-nerves",
+    "color": "#5fd9d9",
+    "tagline": "Pulls the eye outward — and famously the nerve that 'falsely localises'.",
+    "function": {
+      "summary": "The abducens nerve drives the lateral rectus, abducting the eye; its exceptionally long intracranial course means a sixth-nerve palsy can come from raised pressure anywhere — the classic 'false localising' sign.",
+      "detailed": "Its nucleus lies in the dorsal pons beneath the facial colliculus, with interneurons crossing to the contralateral medial rectus subnucleus of CN III (the horizontal gaze circuit via the medial longitudinal fasciculus). Fibres exit at the pontomedullary junction, ascend along the clivus beneath the dura, pierce it in Dorello's canal, cross the cavernous sinus and enter the orbit. A palsy causes horizontal diplopia worse at distance and contralateral gaze, with the affected eye turning inward. Because the nerve bends around the pontine bend and clivus, raised intracranial pressure, mastoiditis (Gradenigo syndrome) or clival tumours stretch it — so the side of the palsy may not match the lesion."
+    },
+    "location": {
+      "description": "Exits at the pontomedullary junction, runs up the clival dura in the prepontine cistern, through Dorello's canal into the cavernous sinus, to the superior orbital fissure.",
+      "neighbours": ["brainstem", "cn7-facial", "basilar-artery", "pituitary gland"]
+    },
+    "connections": {
+      "inputs": ["Contralateral frontal eye field via MLF (conjugate gaze circuitry)"],
+      "outputs": ["Lateral rectus muscle", "Contralateral CN III medial rectus subnucleus (internuclear)"],
+      "pathways": ["Medial longitudinal fasciculus (horizontal gaze)"]
+    },
+    "bloodSupply": "Pontine perforators and cavernous vasa nervorum.",
+    "clinical": [
+      {
+        "title": "False localising palsy",
+        "description": "A sixth-nerve palsy with raised intracranial pressure (tumour, idiopathic intracranial hypertension) may point to the wrong side — the nerve's clival course stretches under pressure."
+      },
+      {
+        "title": "Internuclear ophthalmoplegia contrast",
+        "description": "Distinguishing VI palsy (one eye can't abduct) from INO (both eyes fail to adduct/abduct conjugately) localises MLF vs nerve — a bedside localisation staple."
+      }
+    ],
+    "surgicalNotes": "The nerve is at risk in petrosectomy, clival drilling and cavernous sinus work; Dorello's canal marks the dural crossing. Tumour surgery in the prepontine cistern identifies it against the basilar plexus.",
+    "related": ["brainstem", "cn7-facial", "basilar-artery"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["lateral rectus", "diplopia", "false localising", "gradenigo", "dorello", "horizontal gaze", "mlf"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.3, 0, 0], "path": [[8, -14, -28], [10, -11, -8], [12, -7, 18], [14, -4, 50]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.3, 0, 0], "path": [[-8, -14, -28], [-10, -11, -8], [-12, -7, 18], [-14, -4, 50]] }
+      ]
+    }
+  },
+  {
+    "id": "cn7-facial",
+    "name": "CN VII — Facial nerve",
+    "synonyms": ["facial nerve", "seventh nerve"],
+    "latin": "Nervus facialis",
+    "category": "cranial-nerves",
+    "color": "#f0a0c9",
+    "tagline": "Every facial expression, plus taste and tears — and the nerve of Bell's palsy.",
+    "function": {
+      "summary": "The facial nerve moves all muscles of facial expression, carries taste from the anterior two-thirds of the tongue, and drives lacrimal and salivary secretion — damage differs dramatically depending on the level of injury along its long facial canal course.",
+      "detailed": "Motor fibres from the facial nucleus loop around the abducens nucleus (facial colliculus) and exit the pontomedullary junction; in the internal auditory canal they lie with the nervus intermedius (taste and secretomotor fibres from the superior salivatory and gustatory/solitarius nuclei). The nerve bends at the geniculate ganglion (greater petrosal nerve → lacrimal gland), gives the nerve to stapedius, the chorda tympani (taste + submandibular/sublingual glands), then exits the stylomastoid foramen to fan over the face. Localisation: forehead-sparing weakness with preserved spontaneous expression suggests supranuclear (cortical) lesion; complete hemifacial weakness including forehead = peripheral (Bell's palsy); hyperacusis points to stapedius involvement above the chorda; loss of taste and tearing localises above the geniculate."
+    },
+    "location": {
+      "description": "From the pontomedullary junction through the cerebellopontine angle and internal auditory canal, looping through the petrous temporal bone's facial canal to the stylomastoid foramen and face.",
+      "neighbours": ["brainstem", "cerebellum", "cn8-vestibulocochlear", "parotid gland"]
+    },
+    "connections": {
+      "inputs": ["Cortex (upper motor neuron, bilateral forehead input)", "Taste fibres (nucleus solitarius)", "Limbic/emotional circuits (spontaneous expression)"],
+      "outputs": ["All muscles of facial expression", "Stapedius", "Lacrimal, submandibular and sublingual glands (via pterygopalatine/submandibular ganglia)", "Anterior tongue taste"],
+      "pathways": ["Facial canal (labyrinthine, tympanic, mastoid segments)", "Nervus intermedius", "Chorda tympani"]
+    },
+    "bloodSupply": "Petrous branches of the middle meningeal and stylomastoid arteries; CPA segment from AICA.",
+    "clinical": [
+      {
+        "title": "Bell's palsy",
+        "description": "Idiopathic complete hemifacial palsy including the forehead, often with retroauricular pain and taste change — treat early with steroids; distinguish from stroke (forehead spared) and Ramsay Hunt (vesicles)."
+      },
+      {
+        "title": "Acoustic neuroma early sign",
+        "description": "Facial twitching or weakness with progressive unilateral hearing loss marks a growing vestibular schwannoma pressing the nerve in the internal auditory canal."
+      }
+    ],
+    "surgicalNotes": "Continuous facial nerve EMG monitoring is standard in CPA and parotid surgery; the nerve's fixed anatomy (porus → geniculate → second genu → stylomastoid foramen) is memorised as a surgical map. Mastoid segment decompression follows the same landmarks.",
+    "related": ["brainstem", "cerebellum", "cn8-vestibulocochlear", "cn5-trigeminal"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology", "Rhoton, Cranial Anatomy and Surgical Approaches"],
+    "keywords": ["bell's palsy", "facial weakness", "taste", "stapedius", "hyperacusis", "ramsay hunt", "expression", "chorda tympani"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[10, -12, -40], [14, -10, -36], [17, -8, -12], [19, -4, 20], [20, -1, 45]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[-10, -12, -40], [-14, -10, -36], [-17, -8, -12], [-19, -4, 20], [-20, -1, 45]] }
+      ]
+    }
+  },
+  {
+    "id": "cn8-vestibulocochlear",
+    "name": "CN VIII — Vestibulocochlear nerve",
+    "synonyms": ["auditory nerve", "statoacoustic nerve"],
+    "latin": "Nervus vestibulocochlearis",
+    "category": "cranial-nerves",
+    "color": "#a0b8f0",
+    "tagline": "Hearing and balance — the nerve whose tumour announces itself with deafness.",
+    "function": {
+      "summary": "The vestibulocochlear nerve carries hearing (cochlear division) and balance (vestibular division) from the inner ear to the brainstem; its most important clinical fact is the vestibular schwannoma — a benign tumour of its sheath causing progressive one-sided hearing loss.",
+      "detailed": "Cochlear fibres from the spiral ganglion of Organ of Corti synapse in the dorsal and ventral cochlear nuclei; central fibres bilaterally distribute via the trapezoid body and lateral lemniscus to the inferior colliculi and medial geniculate bodies — bilateral central representation is why unilateral brainstem lesions rarely deafen. Vestibular fibres from the semicircular canals and otoliths reach the four vestibular nuclei, which connect to the cerebellum, spinal cord (vestibulospinal), and eye-movement nuclei via the MLF (vestibulo-ocular reflex). Both divisions traverse the internal auditory canal alongside the facial nerve."
+    },
+    "location": {
+      "description": "From the inner ear through the internal auditory canal to the pontomedullary junction at the cerebellopontine angle.",
+      "neighbours": ["cn7-facial", "brainstem", "cerebellum", "inner ear"]
+    },
+    "connections": {
+      "inputs": ["Hair cells of the organ of Corti", "Hair cells of semicircular canals, utricle and saccule"],
+      "outputs": ["Cochlear nuclei → bilateral auditory pathway", "Vestibular nuclei → cerebellum, MLF, vestibulospinal tracts"],
+      "pathways": ["Lateral lemniscus (auditory)", "Medial longitudinal fasciculus (vestibulo-ocular)"]
+    },
+    "bloodSupply": "Labyrinthine (internal auditory) artery, usually from AICA — its occlusion causes sudden deafness.",
+    "clinical": [
+      {
+        "title": "Vestibular schwannoma",
+        "description": "Progressive unilateral sensorineural hearing loss with tinnitus, sometimes facial twitching and trigeminal numbeness as it grows into the CPA — MRI of the internal auditory canal is the test."
+      },
+      {
+        "title": "Sudden sensorineural hearing loss",
+        "description": "Labyrinthine artery ischaemia, viral injury or demyelination — an otological emergency with a narrow treatment window."
+      }
+    ],
+    "surgicalNotes": "Retrosigmoid and translabyrinthine approaches to the CPA preserve (retrosigmoid/middle fossa) or deliberately sacrifice (translabyrinthine) hearing; AICA's loop in the IAC defines the vascular risk; brainstem auditory evoked potentials monitor the pathway.",
+    "related": ["cn7-facial", "brainstem", "cerebellum"],
+    "references": ["Kandel et al., Principles of Neural Science, 6th ed. (audition/vestibular)", "Snell, Clinical Neuroanatomy, 8th ed."],
+    "keywords": ["hearing", "deafness", "vertigo", "schwannoma", "acoustic neuroma", "tinnitus", "meniere", "labyrinthine"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[10, -12, -40], [14, -11, -37], [16, -10, -33]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.5, 0, 0], "path": [[-10, -12, -40], [-14, -11, -37], [-16, -10, -33]] }
+      ]
+    }
+  },
+  {
+    "id": "cn9-glossopharyngeal",
+    "name": "CN IX — Glossopharyngeal nerve",
+    "synonyms": ["glossopharyngeal nerve"],
+    "latin": "Nervus glossopharyngeus",
+    "category": "cranial-nerves",
+    "color": "#d9d9a0",
+    "tagline": "Taste at the back, the gag reflex, and the body's blood-pressure sensor.",
+    "function": {
+      "summary": "The glossopharyngeal nerve carries taste and sensation from the posterior third of the tongue and oropharynx (afferent gag reflex), senses blood pressure and chemistry at the carotid sinus/carotid body, and drives the stylopharyngeus and parotid secretion.",
+      "detailed": "Its nuclei span the upper medulla: nucleus ambiguus (motor to stylopharyngeus), nucleus solitarius (taste and visceral afferents), spinal trigeminal (general sensation) and the inferior salivatory nucleus (lesser petrosal nerve → otic ganglion → parotid). It exits the medulla, crosses the jugular foramen with CN X and XI, and descends between the carotid vessels. The carotid sinus baroreceptor and carotid body chemoreceptor fibres mediate blood pressure and oxygen reflexes. Its solo jobs clinically: afferent limb of the gag reflex, taste behind the tongue, and the nerve of glossopharyngeal neuralgia."
+    },
+    "location": {
+      "description": "Exits the upper medulla (postolivary sulcus), crosses the jugular foramen, and descends along the pharynx between the internal carotid and the styloid muscles.",
+      "neighbours": ["brainstem", "cn10-vagus", "carotid sinus"]
+    },
+    "connections": {
+      "inputs": ["Posterior tongue taste buds", "Oropharyngeal mucosa", "Carotid sinus and body receptors"],
+      "outputs": ["Stylopharyngeus muscle", "Parotid gland (via otic ganglion)", "Baroreceptor reflex circuits"],
+      "pathways": ["Jugular foramen", "Lesser petrosal nerve", "Solitarius reflex arcs"]
+    },
+    "bloodSupply": "Vertebral/PICA region perforators and ascending pharyngeal artery branches.",
+    "clinical": [
+      {
+        "title": "Glossopharyngeal neuralgia",
+        "description": "Paroxysmal stabbing pain in the throat, tonsil or ear triggered by swallowing or coughing — rare twin of trigeminal neuralgia; beware bradycardic syncope during attacks (vagal spill-over)."
+      },
+      {
+        "title": "Jugular foramen syndrome",
+        "description": "Tumours at the foramen hit IX, X and XI together — hoarseness, dysphagia, shoulder weakness and loss of gag reflex combined localise to this exit."
+      }
+    ],
+    "surgicalNotes": "Jugular foramen approaches (far-lateral, transjugular) map the lower nerves; the nerve's relation to the jugular bulb and the carotid canal defines safe dissection. Glomus jugulare tumours surround it.",
+    "related": ["brainstem", "cn10-vagus", "cn11-accessory"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["gag reflex", "taste", "carotid sinus", "neuralgia", "jugular foramen", "stylopharyngeus", "parotid"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[8, -18, -44], [12, -16, -52], [14, -20, -50], [15, -25, -46]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[-8, -18, -44], [-12, -16, -52], [-14, -20, -50], [-15, -25, -46]] }
+      ]
+    }
+  },
+  {
+    "id": "cn10-vagus",
+    "name": "CN X — Vagus nerve",
+    "synonyms": ["vagus nerve", "tenth nerve", "pneumogastric nerve"],
+    "latin": "Nervus vagus",
+    "category": "cranial-nerves",
+    "color": "#c9a0e0",
+    "tagline": "The great wanderer — parasympathetic control of heart, lungs and gut down to the colon.",
+    "function": {
+      "summary": "The vagus is the longest cranial nerve: it powers the larynx (voice), pharynx (swallowing), carries parasympathetic supply to heart, lungs and gut down to the mid-transverse colon, and reports visceral state back to the brain — its recurrent laryngeal branch is the famous hazard of thyroid surgery.",
+      "detailed": "Nuclei in the medulla: nucleus ambiguus (striated pharynx/larynx muscles), dorsal motor nucleus (parasympathetic preganglionic), nucleus solitarius (visceral afferents), and spinal trigeminal (ear canal sensation — the afferent limb of the ear-cough reflex). It exits through the jugular foramen into the carotid sheath, descends to the thorax where the left recurrent laryngeal loops under the aortic arch and the right under the subclavian artery, both climbing back to the larynx. Lesions cause hoarseness, bovine cough, dysphagia, loss of the gag reflex efferent and uvula deviation away from the lesion. Vagal stimulation slows the heart; implanted vagus nerve stimulators treat drug-resistant epilepsy and depression."
+    },
+    "location": {
+      "description": "From the medulla's postolivary sulcus through the jugular foramen, down the carotid sheath, into thorax and abdomen along the oesophagus.",
+      "neighbours": ["brainstem", "cn9-glossopharyngeal", "carotid sheath", "aortic arch"]
+    },
+    "connections": {
+      "inputs": ["Thoraco-abdominal viscera (stretch, chemoreceptors)", "Aortic bodies and arch baroreceptors", "Concha of ear (general sensation)"],
+      "outputs": ["All pharyngeal/laryngeal muscles except stylopharyngeus and elevator of palate (tensor)", "Heart (slowing), bronchi (constriction), gut to mid-transverse colon (secretomotor/motility)"],
+      "pathways": ["Jugular foramen", "Recurrent laryngeal nerves", "Vagal trunks along the oesophagus"]
+    },
+    "bloodSupply": "Vertebral/PICA perforators and carotid sheath vasa nervorum.",
+    "clinical": [
+      {
+        "title": "Recurrent laryngeal nerve injury",
+        "description": "Thyroidectomy or oesophageal/cardiac surgery damages the RLN — immediate post-op hoarse voice and weak cough; bilateral injury threatens the airway."
+      },
+      {
+        "title": "Vagal bradycardia",
+        "description": "Vagal overactivity (carotid sinus massage, neurocardiogenic syncope) abruptly slows the heart — the reflex behind common faints and the reason gag/throat procedures watch the monitor."
+      }
+    ],
+    "surgicalNotes": "The vagus and its recurrent branch are identified and monitored (LOTTI/EMG) in thyroid and neck surgery; skull-base tumours of the jugular foramen may require sacrifice with voice rehabilitation planning; VNS electrode placement wraps the nerve in the carotid sheath.",
+    "related": ["brainstem", "cn9-glossopharyngeal", "hypothalamus"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["hoarseness", "recurrent laryngeal", "gag reflex", "parasympathetic", "syncope", "vns", "dysphagia", "uvula"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[7, -19, -46], [12, -17, -54], [14, -22, -52], [15, -30, -48], [15, -40, -42]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[-7, -19, -46], [-12, -17, -54], [-14, -22, -52], [-15, -30, -48], [-15, -40, -42]] }
+      ]
+    }
+  },
+  {
+    "id": "cn11-accessory",
+    "name": "CN XI — Accessory nerve",
+    "synonyms": ["spinal accessory nerve", "eleventh nerve"],
+    "latin": "Nervus accessorius",
+    "category": "cranial-nerves",
+    "color": "#a0e0b8",
+    "tagline": "Shrugs and head-turns — the nerve surgeons dread in neck dissections.",
+    "function": {
+      "summary": "The accessory nerve powers the trapezius and sternocleidomastoid; because it runs superficially across the posterior triangle of the neck, it is the nerve most often injured in lymph-node biopsy and neck surgery.",
+      "detailed": "Its cranial roots arise from the nucleus ambiguus and briefly join the vagus (pharyngeal branches), while the spinal roots arise from motor cells in the upper 5–6 cervical cord segments, ascend through the foramen magnum, and unite briefly before exiting via the jugular foramen. The spinal portion supplies sternocleidomastoid (turning the head to the opposite side) and trapezius (shoulder elevation and abduction above ~90°). Division causes the classic post-biopsy syndrome: shoulder droop, lateral scapular winging, inability to abduct the arm past horizontal, and aching shoulder."
+    },
+    "location": {
+      "description": "Spinal roots ascend from cervical cord through the foramen magnum, exit the jugular foramen, and cross the posterior triangle of the neck to trapezius.",
+      "neighbours": ["brainstem", "cn10-vagus", "cn9-glossopharyngeal", "cervical spinal cord"]
+    },
+    "connections": {
+      "inputs": ["Cortex via corticonuclear/spinal motor tracts"],
+      "outputs": ["Sternocleidomastoid and trapezius muscles", "Pharyngeal plexus contributions (cranial root)"],
+      "pathways": ["Foramen magnum → jugular foramen course", "Posterior triangle of the neck"]
+    },
+    "bloodSupply": "Vertebral perforators (spinal roots) and branches of the occipital/transverse cervical arteries.",
+    "clinical": [
+      {
+        "title": "Iatrogenic accessory palsy",
+        "description": "Lymph node biopsy or radical neck dissection cutting the nerve in the posterior triangle — shoulder droop, winged scapula, chronic ache and lost abduction; a classic exam-and-clinic diagnosis."
+      },
+      {
+        "title": "Trapezius weakness pattern",
+        "description": "Distinguishing from C5 radiculopathy (supraspinatus/deltoid also weak) and long thoracic lesions ( serratus, winging pointing forward) localises the nerve clinically."
+      }
+    ],
+    "surgicalNotes": "Nerve-monitoring and meticulous identification in the posterior triangle (where it lies between the superficial and deep cervical fascia) prevent the iatrogenic palsy; jugular foramen tumours may require sacrifice with physiotherapy planning.",
+    "related": ["brainstem", "cn10-vagus", "cn9-glossopharyngeal"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["trapezius", "sternocleidomastoid", "shoulder droop", "scapular winging", "lymph node biopsy", "posterior triangle"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[6, -28, -48], [10, -25, -56], [13, -28, -52], [14, -36, -46], [14, -44, -40]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[-6, -28, -48], [-10, -25, -56], [-13, -28, -52], [-14, -36, -46], [-14, -44, -40]] }
+      ]
+    }
+  },
+  {
+    "id": "cn12-hypoglossal",
+    "name": "CN XII — Hypoglossal nerve",
+    "synonyms": ["hypoglossal nerve"],
+    "latin": "Nervus hypoglossus",
+    "category": "cranial-nerves",
+    "color": "#e0b8a0",
+    "tagline": "Tongue movement — sticks out and points to the side of the lesion.",
+    "function": {
+      "summary": "The hypoglossal nerve moves the tongue — all intrinsic and most extrinsic muscles; on protrusion the tongue deviates toward the side of a lower motor neuron lesion, away from a central one.",
+      "detailed": "Motor neurons in the medulla's hypoglossal nucleus (a column under the fourth ventricle floor, visible as the hypoglossal trigone) exit as rootlets at the preolivary sulcus, merge and traverse the hypoglossal canal, loop around the carotid bifurcation, and reach the tongue. Supplies genioglossus (protrusion), styloglossus, hyoglossus and all intrinsic muscles; palatoglossus is vagal. A lower motor neuron lesion (nucleus, root, nerve) atrophies and fasciculates the tongue, deviating toward the lesion on protrusion (weak genioglossus pushes less). An upper motor neuron lesion deviates away from the cortical lesion (unopposed contralateral genioglossus). XII is at risk in carotid endarterectomy, neck dissection and skull-base approaches."
+    },
+    "location": {
+      "description": "Exits the medulla between pyramid and olive, crosses the hypoglossal canal, loops around the carotid bifurcation and enters the tongue above the hyoid.",
+      "neighbours": ["brainstem", "cn10-vagus", "carotid bifurcation"]
+    },
+    "connections": {
+      "inputs": ["Corticobulbar fibres (contralateral dominant, except genioglossus)"],
+      "outputs": ["Intrinsic tongue muscles, genioglossus, hyoglossus, styloglossus"],
+      "pathways": ["Hypoglossal canal", "Corticobulbar tract (central control)"]
+    },
+    "bloodSupply": "Medullary perforators (vertebral/ASA) and lingual artery branches.",
+    "clinical": [
+      {
+        "title": "Tongue deviation",
+        "description": "Protrusion deviating to one side with atrophy and fasciculations = ipsilateral XII lesion (LMN); deviation without atrophy points centrally — a rapid localising test at the bedside."
+      },
+      {
+        "title": "Post-operative dysarthria",
+        "description": "Carotid endarterectomy or anterior neck surgery stretching the nerve produces slurred articulation; bilateral injury endangers airway protection and swallowing."
+      }
+    ],
+    "surgicalNotes": "Identified crossing the carotid bifurcation — preserved in carotid and neck surgery; the hypoglossal canal is a skull-base corridor landmark (transcondylar approaches); hypoglossal-facial nerve transfer is a reanimation option for facial palsy.",
+    "related": ["brainstem", "cn10-vagus", "cn7-facial"],
+    "references": ["Snell, Clinical Neuroanatomy, 8th ed.", "Duus, Topical Diagnosis in Neurology"],
+    "keywords": ["tongue", "deviation", "fasciculations", "genioglossus", "hypoglossal canal", "dysarthria", "atrophy"],
+    "placeholder": {
+      "parts": [
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[6, -20, -40], [10, -19, -44], [12, -22, -40], [14, -25, -28], [13, -26, -8]] },
+        { "shape": "tube", "position": [0, 0, 0], "size": [1.4, 0, 0], "path": [[-6, -20, -40], [-10, -19, -44], [-12, -22, -40], [-14, -25, -28], [-13, -26, -8]] }
+      ]
+    }
+  }
+]
